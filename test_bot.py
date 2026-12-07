@@ -76,3 +76,13 @@ def test_main_sends_khmer_draft_with_original_link(monkeypatch, tmp_path):
     assert payload["text"].count("https://example.com/story?a=1&amp;b=2") == 1
     assert "made-up" not in payload["text"]
     assert bot.load_history(datetime.datetime.now(bot.CAMBODIA_TIME).date())[0]["urls"] == [article.url]
+
+
+def test_telegram_failure_reports_the_api_reason(monkeypatch):
+    monkeypatch.setenv("TELEGRAM_BOT_TOKEN", "test-token")
+    response = SimpleNamespace(
+        ok=False, status_code=400, json=lambda: {"description": "Bad Request: chat not found"},
+    )
+    with patch.object(bot.requests, "post", return_value=response):
+        with pytest.raises(SystemExit, match="chat not found.*Press Start"):
+            bot.send_to_telegram("draft", 123456)

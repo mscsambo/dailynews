@@ -116,7 +116,10 @@ def collect_articles(history, now):
         for title, url, date, description, parse_date in entries:
             title = clean_feed_text(title)[:250]
             try:
-                published = parse_date(date.strip().replace("Z", "+00:00"))
+                date = date.strip()
+                if date.endswith("Z"):
+                    date = date[:-1] + "+00:00"
+                published = parse_date(date)
                 parsed_url = urlsplit(url)
             except (ValueError, TypeError):
                 continue
@@ -220,10 +223,15 @@ def send_to_telegram(message, review_chat_id):
     except requests.RequestException:
         raise SystemExit("Could not connect to the Telegram Bot API.") from None
     if not response.ok:
-        raise SystemExit(
-            f"Telegram returned HTTP {response.status_code} while sending to the private review chat. "
-            "Confirm that you pressed Start in the chat with the bot configured in GitHub."
-        )
+        try:
+            description = response.json().get("description", "")
+        except ValueError:
+            description = ""
+        description = " ".join(description.replace(token, "[redacted]").replace(str(review_chat_id), "[redacted]").split())
+        hint = ""
+        if "chat not found" in description.lower() or response.status_code == 403:
+            hint = " Press Start in the private chat with the bot configured in GitHub."
+        raise SystemExit(f"Telegram returned HTTP {response.status_code}. {description}{hint}".strip())
     print("Sent the Khmer AI news draft to the private Telegram review chat.")
 
 
