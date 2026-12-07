@@ -12,6 +12,8 @@ import requests
 from google import genai
 from google.genai import errors, types
 
+from telegram_review import APPROVE_KEYBOARD, DRAFT_HEADING, TelegramError, telegram
+
 GEMINI_MODEL = "gemini-3.5-flash-lite"
 CAMBODIA_TIME = datetime.timezone(datetime.timedelta(hours=7))
 HISTORY_FILE = "history.json"
@@ -198,7 +200,7 @@ def summarize_articles(articles):
 
 
 def format_draft(stories, today):
-    lines = [f"🤖 <b>ព័ត៌មានថ្មីៗអំពី AI — {today:%d/%m/%Y}</b>"]
+    lines = [f"🤖 <b>{DRAFT_HEADING} — {today:%d/%m/%Y}</b>"]
     for article, headline, summary in stories:
         lines.append(
             f"🔹 <b>{html.escape(headline)}</b>\n{html.escape(summary)}\n"
@@ -208,30 +210,16 @@ def format_draft(stories, today):
 
 
 def send_to_telegram(message, review_chat_id):
-    token = os.environ["TELEGRAM_BOT_TOKEN"]
     try:
-        response = requests.post(
-            f"https://api.telegram.org/bot{token}/sendMessage",
-            json={
-                "chat_id": review_chat_id,
-                "text": message,
-                "parse_mode": "HTML",
-                "link_preview_options": {"is_disabled": True},
-            },
-            timeout=30,
+        telegram(
+            "sendMessage", chat_id=review_chat_id, text=message, parse_mode="HTML",
+            link_preview_options={"is_disabled": True}, reply_markup=APPROVE_KEYBOARD,
         )
-    except requests.RequestException:
-        raise SystemExit("Could not connect to the Telegram Bot API.") from None
-    if not response.ok:
-        try:
-            description = response.json().get("description", "")
-        except ValueError:
-            description = ""
-        description = " ".join(description.replace(token, "[redacted]").replace(str(review_chat_id), "[redacted]").split())
+    except TelegramError as exc:
         hint = ""
-        if "chat not found" in description.lower() or response.status_code == 403:
+        if "chat not found" in exc.description.lower() or exc.status == 403:
             hint = " Press Start in the private chat with the bot configured in GitHub."
-        raise SystemExit(f"Telegram returned HTTP {response.status_code}. {description}{hint}".strip())
+        raise SystemExit(f"{exc}{hint}") from None
     print("Sent the Khmer AI news draft to the private Telegram review chat.")
 
 
