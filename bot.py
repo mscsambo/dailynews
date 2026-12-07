@@ -5,13 +5,14 @@ import html
 import datetime
 import requests
 from google import genai
-from google.genai import types
+from google.genai import errors, types
 
 # Load secrets from environment variables
 GEMINI_API_KEY = os.environ["GEMINI_API_KEY"]
 TELEGRAM_BOT_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
-TELEGRAM_CHANNEL_ID = os.environ["TELEGRAM_CHANNEL_ID"]
+TELEGRAM_REVIEW_CHAT_ID = os.getenv("TELEGRAM_REVIEW_CHAT_ID", "")
 
+GEMINI_MODEL = "gemini-2.5-flash-lite"
 HISTORY_FILE = "history.json"
 MAX_HISTORY_DAYS = 7
 
@@ -86,11 +87,20 @@ def get_daily_ai_news(history):
         tools=[types.Tool(google_search=types.GoogleSearch())]
     )
 
-    response = client.models.generate_content(
-        model="gemini-4-hydrogen",
-        contents=prompt,
-        config=config,
-    )
+    try:
+        response = client.models.generate_content(
+            model=GEMINI_MODEL,
+            contents=prompt,
+            config=config,
+        )
+    except errors.ClientError as exc:
+        if exc.code in (404, 429):
+            raise SystemExit(
+                f"Gemini returned HTTP {exc.code} for {GEMINI_MODEL}. "
+                "Check model access and Google Search grounding quota in Google AI Studio. "
+                "Gemini 2.5 Flash-Lite requires prior Gemini 2.5 usage on the project."
+            ) from None
+        raise
 
     message = response.text.strip()
 
@@ -116,10 +126,10 @@ def get_daily_ai_news(history):
     return message
 
 
-def send_to_telegram(message_text):
+def send_to_telegram(message_text, review_chat_id):
     url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
     payload = {
-        "chat_id": TELEGRAM_CHANNEL_ID,
+        "chat_id": review_chat_id,
         "text": message_text[:4096],
         "parse_mode": "HTML",
         "disable_web_page_preview": True,
@@ -128,14 +138,21 @@ def send_to_telegram(message_text):
     if not response.ok:
         print("Telegram API Error:", response.text)
     response.raise_for_status()
-    print("Successfully posted Khmer AI news to Telegram!")
+    print("Sent the Khmer AI news draft to the private Telegram review chat.")
 
 
-if __name__ == "__main__":
+def main():
+    if not re.fullmatch(r"[1-9][0-9]*", TELEGRAM_REVIEW_CHAT_ID):
+        raise SystemExit("Set TELEGRAM_REVIEW_CHAT_ID to your numeric private Telegram chat ID.")
+
     history = load_history()
     news_summary = get_daily_ai_news(history)
-    send_to_telegram(news_summary)
+    send_to_telegram(news_summary, int(TELEGRAM_REVIEW_CHAT_ID))
 
     new_headlines = extract_headlines(news_summary)
     if new_headlines:
         save_history(history, new_headlines)
+
+
+if __name__ == "__main__":
+    main()
