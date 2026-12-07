@@ -15,5 +15,22 @@
       "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
       "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "headlines": [
+      "Cohere ធ្វើបច្ចុប្បន្នភាពម៉ូឌែល Transcription និងដាក់ឱ្យដំណើរការ nano version",
+      "CEO របស់ Pangram មិនគبថា AI detector របស់ខ្លួនមានភាពត្រឹមត្រូវ១០០ភាគរយនោះទេ",
+      "OpenAI និង Anthropic ថាចំណុចខ្សោយ cryptographic ថ្មីមិនមែនជាការគំរាមកំហែងបន្ទាន់នោះទេ",
+      "YouTube កាត់ផ្ដាច់ការទូទាត់ប្រាក់សម្រាប់បទចម្រៀងដែលបង្កើតឡើងដោយ AI ទាំងស្រុង",
+      "សេចក្តីថ្លែងការណ៍រួមរវាង OpenAI និង Anthropic លើការរីកចម្រើនផ្នែក cryptography"
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    ]
   }
 ]
