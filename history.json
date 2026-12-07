@@ -1,0 +1,19 @@
+[
+  {
+    "date": "2026-12-07",
+    "headlines": [
+      "OpenAI ព្យាយាមច្រានចោលបណ្តឹងពាក់ព័ន្ធនឹងការបាញ់ប្រហារនៅសាលារៀន",
+      "Apple អាចនឹងបង្កើត App Store សម្រាប់ AI agents",
+      "YouTube បញ្ឈប់ការផ្ដល់ប្រាក់ចំណូលដល់តន្ត្រី AI",
+      "OpenAI និង Anthropic រកឃើញចំណុចខ្សោយនៅក្នុង cryptography របស់អ៊ីនធឺណិត",
+      "ចំណូលប្រចាំឆ្នាំរបស់ OpenAI ស្ថិតនៅប្រមាណ 50 ពាន់លានដុល្លារ"
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+    ]
+  }
+]
