@@ -1,36 +1,78 @@
-import importlib
+import datetime
+import json
 from types import SimpleNamespace
 from unittest.mock import patch
 
 import pytest
 
-
-@pytest.fixture
-def bot(monkeypatch):
-    monkeypatch.setenv("GEMINI_API_KEY", "test-key")
-    monkeypatch.setenv("TELEGRAM_BOT_TOKEN", "test-token")
-    return importlib.import_module("bot")
+import bot
 
 
 @pytest.mark.parametrize("chat_id", ["", "-100123456", "@news_channel"])
-def test_main_rejects_missing_or_channel_chat_id(bot, monkeypatch, chat_id):
-    monkeypatch.setattr(bot, "TELEGRAM_REVIEW_CHAT_ID", chat_id)
-    with patch.object(bot.genai, "Client") as gemini, patch.object(bot.requests, "post") as post:
+def test_main_rejects_missing_or_channel_chat_id(monkeypatch, chat_id):
+    monkeypatch.setenv("TELEGRAM_REVIEW_CHAT_ID", chat_id)
+    with patch.object(bot.requests, "get") as get, patch.object(bot.requests, "post") as post:
         with pytest.raises(SystemExit, match="TELEGRAM_REVIEW_CHAT_ID"):
             bot.main()
-    gemini.assert_not_called()
+    get.assert_not_called()
     post.assert_not_called()
 
 
-def test_main_sends_grounded_draft_to_private_chat(bot, monkeypatch, tmp_path):
-    monkeypatch.setattr(bot, "TELEGRAM_REVIEW_CHAT_ID", "123456")
+def test_collects_fresh_rss_and_atom_articles(monkeypatch):
+    now = datetime.datetime(2026, 12, 7, 12, tzinfo=datetime.timezone.utc)
+    rss = b"""<rss><channel>
+      <item><title>New RSS story</title><link>https://example.com/rss</link>
+        <pubDate>Mon, 07 Dec 2026 10:00:00 GMT</pubDate><description>&lt;b&gt;RSS text&lt;/b&gt;</description></item>
+      <item><title>Old story</title><link>https://example.com/old</link>
+        <pubDate>Tue, 01 Dec 2026 10:00:00 GMT</pubDate></item>
+    </channel></rss>"""
+    atom = b"""<feed xmlns="http://www.w3.org/2005/Atom">
+      <entry><title>New Atom story</title><link href="https://example.com/atom"/>
+        <published>2026-12-07T11:00:00Z</published><summary>Atom text</summary></entry>
+      <entry><title>Previously sent</title><link href="https://example.com/sent"/>
+        <published>2026-12-07T11:00:00Z</published></entry>
+    </feed>"""
+    monkeypatch.setattr(bot, "FEEDS", ("https://example.com/feed1", "https://example.com/feed2"))
+    with patch.object(bot.requests, "get") as get:
+        get.side_effect = [
+            SimpleNamespace(content=body, raise_for_status=lambda: None) for body in (rss, atom)
+        ]
+        articles = bot.collect_articles([{"urls": ["https://example.com/sent"]}], now)
+
+    assert [article.title for article in articles] == ["New Atom story", "New RSS story"]
+    assert articles[1].description == "RSS text"
+
+
+def test_main_sends_khmer_draft_with_original_link(monkeypatch, tmp_path):
+    monkeypatch.setenv("GEMINI_API_KEY", "test-key")
+    monkeypatch.setenv("TELEGRAM_BOT_TOKEN", "test-token")
+    monkeypatch.setenv("TELEGRAM_REVIEW_CHAT_ID", "123456")
     monkeypatch.setattr(bot, "HISTORY_FILE", tmp_path / "history.json")
-    with patch.object(bot.genai, "Client") as gemini, patch.object(bot.requests, "post") as post:
-        generate = gemini.return_value.models.generate_content
-        generate.return_value = SimpleNamespace(text="🔹 <b>Test headline</b>", candidates=[])
+    article = bot.Article(
+        "Test story", "https://example.com/story?a=1&b=2",
+        datetime.datetime.now(datetime.timezone.utc), "Test description",
+    )
+    summary = {
+        "article_id": 1,
+        "headline": "ចំណងជើង <AI>",
+        "summary": "ការសង្ខេប",
+        "url": "https://example.net/made-up",
+    }
+    with (
+        patch.object(bot, "collect_articles", return_value=[article]),
+        patch.object(bot.genai, "Client") as gemini,
+        patch.object(bot.requests, "post") as post,
+    ):
+        generate = gemini.return_value.__enter__.return_value.models.generate_content
+        generate.return_value = SimpleNamespace(text=json.dumps([summary, summary]))
         bot.main()
 
-    assert generate.call_args.kwargs["model"] == "gemini-2.5-flash-lite"
-    assert generate.call_args.kwargs["config"].tools[0].google_search is not None
-    assert post.call_args.kwargs["json"]["chat_id"] == 123456
-    assert bot.load_history()[0]["headlines"] == ["Test headline"]
+    request = generate.call_args.kwargs
+    assert request["model"] == "gemini-3.5-flash-lite"
+    assert not request["config"].tools
+    payload = post.call_args.kwargs["json"]
+    assert payload["chat_id"] == 123456
+    assert "ចំណងជើង &lt;AI&gt;" in payload["text"]
+    assert payload["text"].count("https://example.com/story?a=1&amp;b=2") == 1
+    assert "made-up" not in payload["text"]
+    assert bot.load_history(datetime.datetime.now(bot.CAMBODIA_TIME).date())[0]["urls"] == [article.url]
