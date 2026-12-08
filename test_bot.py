@@ -43,6 +43,25 @@ def test_collects_fresh_rss_and_atom_articles(monkeypatch):
     assert articles[1].description == "RSS text"
 
 
+def test_busy_publisher_cannot_crowd_out_another_feed(monkeypatch):
+    now = datetime.datetime(2026, 12, 8, 12, tzinfo=datetime.timezone.utc)
+    entries = [
+        f"<item><title>Story {i}</title><link>https://www.busy.example/{i}</link>"
+        "<pubDate>Tue, 08 Dec 2026 10:00:00 GMT</pubDate></item>"
+        for i in range(20)
+    ]
+    entries.append(
+        "<item><title>Another publisher</title><link>https://other.example/story</link>"
+        "<pubDate>Mon, 07 Dec 2026 11:00:00 GMT</pubDate></item>"
+    )
+    body = f"<rss><channel>{''.join(entries)}</channel></rss>".encode()
+    monkeypatch.setattr(bot, "FEEDS", ("https://example.com/feed",))
+    with patch.object(bot.requests, "get", return_value=SimpleNamespace(content=body, raise_for_status=lambda: None)):
+        articles = bot.collect_articles([], now)
+
+    assert [article.publisher for article in articles] == ["busy.example"] * 3 + ["other.example"]
+
+
 def test_main_sends_khmer_draft_with_original_link(monkeypatch, tmp_path):
     monkeypatch.setenv("GEMINI_API_KEY", "test-key")
     monkeypatch.setenv("TELEGRAM_BOT_TOKEN", "test-token")

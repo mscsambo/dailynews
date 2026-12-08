@@ -76,3 +76,22 @@ def test_verification_checks_channel_without_sending(monkeypatch):
     review.main()
 
     assert [args.args[0] for args in api.call_args_list] == ["getWebhookInfo", "getChat", "getMe", "getChatMember"]
+
+
+def test_poll_processes_only_authorized_updates_before_acknowledging(monkeypatch):
+    approved = callback()
+    api = Mock(side_effect=[[
+        {"update_id": 5, "callback_query": callback(sender=999)},
+        {"update_id": 6, "callback_query": approved},
+    ], []])
+    channel_check = Mock()
+    publish = Mock()
+    monkeypatch.setattr(review, "telegram", api)
+    monkeypatch.setattr(review, "check_channel", channel_check)
+    monkeypatch.setattr(review, "publish_approval", publish)
+
+    review.poll_approvals(REVIEW_ID, CHANNEL_ID)
+
+    channel_check.assert_called_once_with(CHANNEL_ID)
+    publish.assert_called_once_with(approved, REVIEW_ID, CHANNEL_ID)
+    assert api.call_args_list[-1] == call("getUpdates", offset=7, limit=1, allowed_updates=["callback_query"])

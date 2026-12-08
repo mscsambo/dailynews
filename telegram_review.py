@@ -1,6 +1,7 @@
 import os
 import re
 import sys
+import time
 
 import requests
 
@@ -101,6 +102,37 @@ def publish_approval(query, review_id, channel_id):
     print("Posted an approved private draft to Digital Learning.")
 
 
+def poll_approvals(review_id, channel_id, wait_seconds=0):
+    deadline = time.monotonic() + wait_seconds
+    offset = None
+    while True:
+        remaining = deadline - time.monotonic()
+        options = {"allowed_updates": ["callback_query"], "timeout": 5 if not wait_seconds else max(1, min(20, int(remaining)))}
+        if offset is not None:
+            options["offset"] = offset
+        try:
+            updates = telegram("getUpdates", **options)
+        except TelegramError as exc:
+            if exc.status == 409:
+                raise SystemExit("Telegram updates are already handled by a webhook or another polling process.") from None
+            raise
+
+        queries = [query for update in updates if (query := authorized_callback(update, review_id))]
+        if updates:
+            print(f"Received {len(updates)} Telegram updates and found {len(queries)} authorized approvals.")
+            offset = max(update["update_id"] for update in updates) + 1
+        if queries:
+            check_channel(channel_id)
+            for query in queries:
+                publish_approval(query, review_id, channel_id)
+        if queries or time.monotonic() >= deadline:
+            if offset is not None:
+                telegram("getUpdates", offset=offset, limit=1, allowed_updates=["callback_query"])
+            if not queries:
+                print("No pending Telegram approvals.")
+            return
+
+
 def main():
     review = os.getenv("TELEGRAM_REVIEW_CHAT_ID", "")
     channel = os.getenv("TELEGRAM_CHANNEL_ID", "")
@@ -115,16 +147,8 @@ def main():
         print("Verified Digital Learning and the bot's permission to post. No messages sent.")
         return
 
-    options = {"allowed_updates": ["callback_query"], "timeout": 5}
-    updates = telegram("getUpdates", **options)
-    if not updates:
-        return
-    queries = [query for update in updates if (query := authorized_callback(update, review_id))]
-    if queries:
-        check_channel(channel_id)
-        for query in queries:
-            publish_approval(query, review_id, channel_id)
-    telegram("getUpdates", offset=max(update["update_id"] for update in updates) + 1, limit=1, allowed_updates=["callback_query"])
+    wait_seconds = 180 if sys.argv[1:] == ["--wait-for-approval"] else 0
+    poll_approvals(review_id, channel_id, wait_seconds)
 
 
 if __name__ == "__main__":

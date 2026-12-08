@@ -3,6 +3,7 @@ import html
 import json
 import os
 import re
+from collections import Counter
 from dataclasses import dataclass
 from email.utils import parsedate_to_datetime
 from urllib.parse import urlsplit
@@ -21,12 +22,18 @@ MAX_HISTORY_DAYS = 7
 MAX_ARTICLE_AGE = datetime.timedelta(days=3)
 MAX_ARTICLES = 20
 MAX_STORIES = 5
+MAX_ARTICLES_PER_PUBLISHER = 3
 FEEDS = (
     "https://techcrunch.com/category/artificial-intelligence/feed/",
     "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
     "https://openai.com/news/rss.xml",
     "https://deepmind.google/blog/rss.xml",
     "https://blog.google/innovation-and-ai/technology/ai/rss/",
+    "https://arstechnica.com/ai/feed/",
+    "https://www.wired.com/feed/tag/ai/latest/rss",
+    "https://www.technologyreview.com/topic/artificial-intelligence/feed/",
+    "https://news.mit.edu/rss/topic/artificial-intelligence2",
+    "https://huggingface.co/blog/feed.xml",
 )
 SUMMARY_SCHEMA = {
     "type": "array",
@@ -48,6 +55,11 @@ class Article:
     url: str
     published: datetime.datetime
     description: str
+
+    @property
+    def publisher(self):
+        host = urlsplit(self.url).hostname or ""
+        return host.removeprefix("www.")
 
 
 def load_history(today):
@@ -136,22 +148,31 @@ def collect_articles(history, now):
         raise SystemExit("No RSS or Atom feeds could be read.")
 
     fresh = []
+    publisher_counts = Counter()
     for article in sorted(articles, key=lambda item: item.published, reverse=True):
         title = article.title.casefold()
-        if article.url not in posted_urls and title not in posted_titles:
-            fresh.append(article)
-            posted_urls.add(article.url)
-            posted_titles.add(title)
-    return fresh[:MAX_ARTICLES]
+        if article.url in posted_urls or title in posted_titles:
+            continue
+        if publisher_counts[article.publisher] >= MAX_ARTICLES_PER_PUBLISHER:
+            continue
+        fresh.append(article)
+        posted_urls.add(article.url)
+        posted_titles.add(title)
+        publisher_counts[article.publisher] += 1
+        if len(fresh) == MAX_ARTICLES:
+            break
+    print(f"Found {len(fresh)} fresh stories from {len(publisher_counts)} publishers.")
+    return fresh
 
 
 def summarize_articles(articles):
     sources = [
-        {"article_id": index, "title": article.title, "description": article.description}
+        {"article_id": index, "publisher": article.publisher, "title": article.title, "description": article.description}
         for index, article in enumerate(articles, start=1)
     ]
     prompt = (
         f"Choose up to {MAX_STORIES} distinct and important AI news items from the feed below. "
+        "Prefer a different publisher for each story. Use at most two stories from any one publisher. "
         "Write each headline and a short 1–2 sentence summary in natural Khmer. "
         "Keep technical terms and proper names in English where natural. "
         "Use only facts stated in the supplied item, and omit duplicates or items with too little information. "
@@ -180,6 +201,7 @@ def summarize_articles(articles):
         raise SystemExit("Gemini returned an unexpected summary format.")
 
     stories = []
+    publisher_counts = Counter()
     selected = set()
     for item in summaries:
         if not isinstance(item, dict):
@@ -192,7 +214,11 @@ def summarize_articles(articles):
             and article_id not in selected and isinstance(headline, str) and headline.strip()
             and isinstance(summary, str) and summary.strip()
         ):
-            stories.append((articles[article_id - 1], headline.strip()[:180], summary.strip()[:450]))
+            article = articles[article_id - 1]
+            if publisher_counts[article.publisher] >= 2:
+                continue
+            stories.append((article, headline.strip()[:180], summary.strip()[:450]))
+            publisher_counts[article.publisher] += 1
             selected.add(article_id)
         if len(stories) == MAX_STORIES:
             break
