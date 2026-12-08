@@ -32,5 +32,22 @@
       "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
       "https://openai.com/index/joint-statement-recent-advances-cryptography"
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "headlines": [
+      "Instinct និង DoorDash កاونការសហការគ្នាលើសេវាកម្មដឹកជញ្ជូនតាមរយៈ AI agent",
+      "កិច្ចព្រមព្រៀងសម្ងាត់រវាង Nvidia និងរដ្ឋាភិបាលក្រុងប៉េកាំង ជួយដល់មន្ទីរពិសោធន៍ AI របស់ចិន",
+      "Nvidia, Microsoft និង OpenAI ចាប់ដៃគ្នាតភ្ជាប់ AI agents",
+      "ក្រុមហ៊ុន Startup ផ្នែក Vibe-coding ឈ្មោះ Anything បិទទ្វារកម្មវិធី AI app builder",
+      "នាយកប្រតិបត្តិ Nvidia លោក Jensen Huang មិនអាចចងចាំបានក្នុងការសាកសួររបស់សភា"
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+    ]
   }
 ]
