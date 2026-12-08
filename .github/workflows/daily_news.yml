@@ -2,11 +2,15 @@ name: Daily AI News Bot
 
 on:
   schedule:
-    - cron: '0 1 * * *' # 01:00 UTC = 08:00 AM ICT (Cambodia)
+    - cron: '15 1,11 * * *' # 08:15 and 18:15 in Cambodia (UTC+7)
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: dailynews-drafts-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   post-news:
