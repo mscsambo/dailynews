@@ -49,5 +49,22 @@
       "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
       "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "headlines": [
+      "Suno បង្កើត record label ថ្មីដើម្បីកំណត់និយមន័យឡើងវិញលើ AI-generated music",
+      "Google និង Kaggle បើកវគ្សិក្សា AI Evaluation Intensive រយៈពេល ៥ថ្ងៃ",
+      "Demis Hassabis ពិភាក្សាអំពីសក្តានុពលរបស់ AI ក្នុងការផ្លាស់ប្តូរការរកឃើញបែបវិទ្យាសាស្ត្រ",
+      "Chief scientist របស់ OpenAI ព្រមានពីការប្រណាំងប្រជែងលើ AI",
+      "Tidal លុបចោលបទចម្រៀង AI និងហាមឃាត់ការអាប់ឡូតនាពេលអនាគត"
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+      "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
+    ]
   }
 ]
