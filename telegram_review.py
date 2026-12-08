@@ -25,9 +25,12 @@ def telegram(method, **payload):
     token = os.environ["TELEGRAM_BOT_TOKEN"]
     try:
         response = requests.post(f"https://api.telegram.org/bot{token}/{method}", json=payload, timeout=25)
-        body = response.json()
-    except (requests.RequestException, ValueError):
+    except requests.RequestException:
         raise TelegramError(method) from None
+    try:
+        body = response.json()
+    except ValueError:
+        raise TelegramError(method, response.status_code, "Telegram did not return JSON.") from None
     if not response.ok or not body.get("ok"):
         description = str(body.get("description", "")).replace(token, "[redacted]")
         for key in ("chat_id", "from_chat_id", "user_id"):
@@ -102,24 +105,33 @@ def publish_approval(query, review_id, channel_id):
     print("Posted an approved private draft to Digital Learning.")
 
 
+def read_updates(**options):
+    for attempt in range(3):
+        try:
+            return telegram("getUpdates", allowed_updates=["callback_query"], **options)
+        except TelegramError as exc:
+            if exc.status == 409:
+                raise SystemExit("Telegram updates are already handled by a webhook or another polling process.") from None
+            if attempt == 2 or (exc.status is not None and exc.status not in (200, 429) and exc.status < 500):
+                raise
+            print(f"{exc} Retrying the update read.")
+            time.sleep(2 ** attempt)
+
+
 def poll_approvals(review_id, channel_id, wait_seconds=0):
     deadline = time.monotonic() + wait_seconds
     offset = None
     while True:
         remaining = deadline - time.monotonic()
-        options = {"allowed_updates": ["callback_query"], "timeout": 5 if not wait_seconds else max(1, min(20, int(remaining)))}
+        options = {"timeout": 5 if not wait_seconds else max(1, min(10, int(remaining)))}
         if offset is not None:
             options["offset"] = offset
-        try:
-            updates = telegram("getUpdates", **options)
-        except TelegramError as exc:
-            if exc.status == 409:
-                raise SystemExit("Telegram updates are already handled by a webhook or another polling process.") from None
-            raise
+        updates = read_updates(**options)
 
         queries = [query for update in updates if (query := authorized_callback(update, review_id))]
         if updates:
-            print(f"Received {len(updates)} Telegram updates and found {len(queries)} authorized approvals.")
+            callbacks = sum("callback_query" in update for update in updates)
+            print(f"Read {len(updates)} Telegram updates, {callbacks} button taps, and {len(queries)} authorized approvals.")
             offset = max(update["update_id"] for update in updates) + 1
         if queries:
             check_channel(channel_id)
@@ -127,7 +139,7 @@ def poll_approvals(review_id, channel_id, wait_seconds=0):
                 publish_approval(query, review_id, channel_id)
         if queries or time.monotonic() >= deadline:
             if offset is not None:
-                telegram("getUpdates", offset=offset, limit=1, allowed_updates=["callback_query"])
+                read_updates(offset=offset, limit=1)
             if not queries:
                 print("No pending Telegram approvals.")
             return

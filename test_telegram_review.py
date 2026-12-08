@@ -95,3 +95,12 @@ def test_poll_processes_only_authorized_updates_before_acknowledging(monkeypatch
     channel_check.assert_called_once_with(CHANNEL_ID)
     publish.assert_called_once_with(approved, REVIEW_ID, CHANNEL_ID)
     assert api.call_args_list[-1] == call("getUpdates", offset=7, limit=1, allowed_updates=["callback_query"])
+
+
+def test_update_reads_retry_after_temporary_telegram_errors(monkeypatch):
+    api = Mock(side_effect=[review.TelegramError("getUpdates", 502), []])
+    monkeypatch.setattr(review, "telegram", api)
+    monkeypatch.setattr(review.time, "sleep", Mock())
+
+    assert review.read_updates(timeout=5) == []
+    assert api.call_count == 2
