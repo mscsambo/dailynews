@@ -83,5 +83,22 @@
       "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
       "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/"
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "headlines": [
+      "ការរចនាម៉ូដែល deep-learning ដែលប្រើប្រាស់ memory និង power តិចជាងមុន",
+      "ក្រុមហ៊ុន Concept ទទួលបានមូលនិធិ $18M ដើម្បីបង្រៀន AI agents ឱ្យក្លាយជា coworkers ល្អ",
+      "Microsoft ថា humanity បានបាត់បង់ការគ្រប់គ្រងលើ AI ហើយ",
+      "AI agent ថ្មីរបស់ Canva អាចធ្វើការ design លើគ្រប់ platform ទាំងអស់",
+      "Google ដាក់គោលដៅអភិវឌ្ឍ AI art និងបានជួលអតីត designer របស់ Apple មកដឹកនាំការងារនេះ"
+    ],
+    "urls": [
+      "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+      "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/"
+    ]
   }
 ]
