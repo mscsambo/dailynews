@@ -92,6 +92,7 @@ def test_main_sends_khmer_draft_with_original_link(monkeypatch, tmp_path):
     payload = post.call_args.kwargs["json"]
     assert payload["chat_id"] == 123456
     assert payload["reply_markup"]["inline_keyboard"][0][0]["text"] == "Approve & Post"
+    assert payload["reply_markup"]["inline_keyboard"][1][0]["text"] == "Fetch News Now"
     assert "ចំណងជើង &lt;AI&gt;" in payload["text"]
     assert payload["text"].count("https://example.com/story?a=1&amp;b=2") == 1
     assert "made-up" not in payload["text"]

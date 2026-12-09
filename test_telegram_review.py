@@ -1,3 +1,4 @@
+from types import SimpleNamespace
 from unittest.mock import Mock, call
 
 import pytest
@@ -104,3 +105,35 @@ def test_update_reads_retry_after_temporary_telegram_errors(monkeypatch):
 
     assert review.read_updates(timeout=5) == []
     assert api.call_count == 2
+
+
+def test_fetch_button_dispatches_main_once_without_publishing(monkeypatch):
+    fetch = callback()
+    fetch["data"] = review.FETCH_CALLBACK
+    fetch["message"]["text"] = review.FETCH_MENU_TEXT
+    other_user = {**fetch, "from": {"id": 999}}
+    reads = Mock(side_effect=[[
+        {"update_id": 8, "callback_query": other_user},
+        {"update_id": 9, "callback_query": fetch},
+        {"update_id": 10, "callback_query": {**fetch, "id": "second-tap"}},
+    ], []])
+    publish = Mock()
+    post = Mock(return_value=SimpleNamespace(status_code=204))
+    telegram = Mock()
+    monkeypatch.setattr(review, "read_updates", reads)
+    monkeypatch.setattr(review, "publish_approval", publish)
+    monkeypatch.setattr(review, "telegram", telegram)
+    monkeypatch.setattr(review.requests, "post", post)
+    monkeypatch.setenv("GITHUB_REPOSITORY", "owner/dailynews")
+    monkeypatch.setenv("GITHUB_TOKEN", "test-token")
+
+    review.poll_approvals(REVIEW_ID, CHANNEL_ID)
+
+    publish.assert_not_called()
+    post.assert_called_once()
+    assert post.call_args.args[0] == "https://api.github.com/repos/owner/dailynews/actions/workflows/daily_news.yml/dispatches"
+    assert post.call_args.kwargs["json"] == {"ref": "main"}
+    assert telegram.call_args_list[0] == call("answerCallbackQuery", callback_query_id="callback-id")
+    assert telegram.call_args_list[1] == call("answerCallbackQuery", callback_query_id="second-tap")
+    assert telegram.call_args.kwargs["chat_id"] == REVIEW_ID
+    assert "News fetch queued" in telegram.call_args.kwargs["text"]

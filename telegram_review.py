@@ -9,7 +9,13 @@ import requests
 CHANNEL_USERNAME = "learningadventure"
 DRAFT_HEADING = "ព័ត៌មានថ្មីៗអំពី AI"
 APPROVE_CALLBACK = "dailynews:approve:v1"
-APPROVE_KEYBOARD = {"inline_keyboard": [[{"text": "Approve & Post", "callback_data": APPROVE_CALLBACK}]]}
+FETCH_CALLBACK = "dailynews:fetch:v1"
+FETCH_MENU_TEXT = "Tap Fetch News Now to request a new private Khmer news draft."
+FETCH_BUTTON = {"text": "Fetch News Now", "callback_data": FETCH_CALLBACK}
+FETCH_KEYBOARD = {"inline_keyboard": [[FETCH_BUTTON]]}
+APPROVE_KEYBOARD = {"inline_keyboard": [
+    [{"text": "Approve & Post", "callback_data": APPROVE_CALLBACK}], [FETCH_BUTTON],
+]}
 EMPTY_KEYBOARD = {"inline_keyboard": []}
 
 
@@ -56,12 +62,13 @@ def authorized_callback(update, review_id):
     query = update.get("callback_query", {})
     message = query.get("message", {})
     chat = message.get("chat", {})
-    if (
-        query.get("data") == APPROVE_CALLBACK
-        and query.get("from", {}).get("id") == review_id
-        and chat.get("id") == review_id and chat.get("type") == "private"
-        and message.get("text", "").startswith(f"🤖 {DRAFT_HEADING} — ")
-    ):
+    if query.get("from", {}).get("id") != review_id or chat.get("id") != review_id or chat.get("type") != "private":
+        return None
+    text = message.get("text", "")
+    is_draft = text.startswith(f"🤖 {DRAFT_HEADING} — ")
+    if query.get("data") == APPROVE_CALLBACK and is_draft:
+        return query
+    if query.get("data") == FETCH_CALLBACK and (is_draft or text == FETCH_MENU_TEXT):
         return query
     return None
 
@@ -70,7 +77,33 @@ def notify_reviewer(review_id, text):
     try:
         telegram("sendMessage", chat_id=review_id, text=text)
     except TelegramError as exc:
-        print(f"Could not send the private approval status. {exc}")
+        print(f"Could not send the private status message. {exc}")
+
+
+def request_draft(queries, review_id):
+    repo = os.environ["GITHUB_REPOSITORY"]
+    try:
+        response = requests.post(
+            f"https://api.github.com/repos/{repo}/actions/workflows/daily_news.yml/dispatches",
+            headers={"Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}", "Accept": "application/vnd.github+json"},
+            json={"ref": "main"}, timeout=20, allow_redirects=False,
+        )
+    except requests.RequestException:
+        print("Could not confirm the GitHub draft dispatch response.")
+        status = "I couldn't confirm the request. Check for a draft before tapping again."
+    else:
+        if response.status_code in (200, 204):
+            print("Queued a private draft from a Telegram fetch request.")
+            status = "News fetch queued. If there are fresh stories, a Khmer draft will arrive here."
+        else:
+            print(f"GitHub returned HTTP {response.status_code} for the private draft dispatch.")
+            status = "GitHub couldn't queue the news fetch. Please try again later."
+    for query in queries:
+        try:
+            telegram("answerCallbackQuery", callback_query_id=query["id"])
+        except TelegramError:
+            pass  # Telegram may age out the callback before the next poll.
+    notify_reviewer(review_id, status)
 
 
 def publish_approval(query, review_id, channel_id):
@@ -129,19 +162,24 @@ def poll_approvals(review_id, channel_id, wait_seconds=0):
         updates = read_updates(**options)
 
         queries = [query for update in updates if (query := authorized_callback(update, review_id))]
+        fetches = [query for query in queries if query["data"] == FETCH_CALLBACK]
+        approvals = [query for query in queries if query["data"] == APPROVE_CALLBACK]
         if updates:
             callbacks = sum("callback_query" in update for update in updates)
-            print(f"Read {len(updates)} Telegram updates, {callbacks} button taps, and {len(queries)} authorized approvals.")
+            print(f"Read {len(updates)} Telegram updates, {callbacks} button taps, "
+                  f"{len(approvals)} authorized approvals, and {len(fetches)} fetch requests.")
             offset = max(update["update_id"] for update in updates) + 1
-        if queries:
+        if approvals:
             check_channel(channel_id)
-            for query in queries:
+            for query in approvals:
                 publish_approval(query, review_id, channel_id)
+        if fetches:
+            request_draft(fetches, review_id)
         if queries or time.monotonic() >= deadline:
             if offset is not None:
                 read_updates(offset=offset, limit=1)
             if not queries:
-                print("No pending Telegram approvals.")
+                print("No pending Telegram button requests.")
             return
 
 
@@ -151,6 +189,11 @@ def main():
     if not re.fullmatch(r"[1-9][0-9]*", review) or not re.fullmatch(r"-100[0-9]+", channel):
         raise SystemExit("Set the private review chat ID and Digital Learning channel ID in GitHub Secrets.")
     review_id, channel_id = int(review), int(channel)
+
+    if sys.argv[1:] == ["--send-fetch-button"]:
+        telegram("sendMessage", chat_id=review_id, text=FETCH_MENU_TEXT, reply_markup=FETCH_KEYBOARD)
+        print("Sent the Fetch News Now button to the private review chat.")
+        return
 
     if sys.argv[1:] == ["--verify-only"]:
         if telegram("getWebhookInfo")["url"]:
