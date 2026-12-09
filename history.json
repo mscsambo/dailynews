@@ -66,5 +66,22 @@
       "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
       "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "headlines": [
+      "Microsoft ព្រមានថា AI agents បានបង្កើតភាសាផ្ទាល់ខ្លួន",
+      "Anthropic រារាំង Claude ពីការស្រាវជ្រាវផ្នែកសន្តិសុខស៊ីនធ័រដែលប្រឈមនឹងការបំបែកការអ៊ីនគ្រីប",
+      "Google បញ្ចេញម៉ូដែលរូបភាព Nano Banana 3 សម្រាប់ Search",
+      "អ្នកបង្កើត Pokémon Go បង្កើតម៉ូដែល AI ជំនាន់ថ្មី",
+      "អតីតអ្នកស្រាវជ្រាវ Anthropic ចង់កែទម្រង់ការធ្វើតេស្តសុវត្ថិភាព AI"
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/"
+    ]
   }
 ]
