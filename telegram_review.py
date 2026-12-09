@@ -1,3 +1,6 @@
+import hashlib
+import hmac
+import json
 import os
 import re
 import sys
@@ -183,12 +186,85 @@ def poll_approvals(review_id, channel_id, wait_seconds=0):
             return
 
 
+def process_webhook_callback(review_id, channel_id):
+    with open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8") as event_file:
+        inputs = json.load(event_file)["inputs"]
+    payload = inputs.get("webhook_callback", "")
+    signature = inputs.get("webhook_signature", "")
+    secret = os.environ.get("TELEGRAM_WEBHOOK_SECRET", "")
+    if not secret or not re.fullmatch(r"[a-f0-9]{64}", signature) or len(payload) > 512:
+        raise SystemExit("Missing or invalid webhook authentication.")
+    expected = hmac.new(secret.encode(), payload.encode(), hashlib.sha256).hexdigest()
+    if not hmac.compare_digest(expected, signature):
+        raise SystemExit("Webhook callback signature did not match.")
+
+    try:
+        callback = json.loads(payload)
+    except ValueError:
+        raise SystemExit("Malformed webhook callback.") from None
+    if not isinstance(callback, dict):
+        raise SystemExit("Invalid webhook callback.")
+    timestamp = callback.get("timestamp")
+    message_id = callback.get("message_id")
+    query_id = callback.get("id")
+    if (
+        callback.get("review_id") != review_id
+        or type(timestamp) is not int or not -60 <= time.time() - timestamp <= 3600
+        or type(message_id) is not int or message_id <= 0
+        or not isinstance(query_id, str) or not re.fullmatch(r"[A-Za-z0-9_-]{1,128}", query_id)
+    ):
+        raise SystemExit("Invalid or expired webhook callback.")
+
+    query = {"id": query_id, "message": {"message_id": message_id}}
+    if callback.get("action") == FETCH_CALLBACK:
+        request_draft([query], review_id)
+    elif callback.get("action") == APPROVE_CALLBACK:
+        check_channel(channel_id)
+        publish_approval(query, review_id, channel_id)
+    else:
+        raise SystemExit("Unsupported webhook callback action.")
+
+
+def configure_webhook():
+    endpoint = os.environ.get("TELEGRAM_WEBHOOK_URL", "")
+    secret = os.environ.get("TELEGRAM_WEBHOOK_SECRET", "")
+    if not re.fullmatch(r"https://[A-Za-z0-9.-]+/telegram", endpoint) or not re.fullmatch(r"[A-Za-z0-9_-]{32,256}", secret):
+        raise SystemExit("Configure the HTTPS webhook endpoint and shared secret in GitHub.")
+    if telegram("getMe").get("username", "").casefold() != "angkorwatkhbot":
+        raise SystemExit("TELEGRAM_BOT_TOKEN must identify @angkorwatkhbot.")
+    current = telegram("getWebhookInfo")["url"]
+    if current and current != endpoint:
+        raise SystemExit("This bot already has a different webhook registered.")
+    try:
+        health = requests.get(
+            endpoint.removesuffix("/telegram") + "/health",
+            headers={"X-Telegram-Bot-Api-Secret-Token": secret},
+            timeout=10, allow_redirects=False,
+        )
+    except requests.RequestException:
+        raise SystemExit("The hosted webhook did not respond to its health check.") from None
+    if health.status_code != 204:
+        raise SystemExit("The hosted webhook is not ready.")
+    telegram("setWebhook", url=endpoint, secret_token=secret, allowed_updates=["callback_query"], max_connections=1)
+    if telegram("getWebhookInfo")["url"] != endpoint:
+        raise SystemExit("Telegram did not confirm the webhook registration.")
+    print("Telegram confirmed the webhook for @angkorwatkhbot.")
+
+
 def main():
     review = os.getenv("TELEGRAM_REVIEW_CHAT_ID", "")
     channel = os.getenv("TELEGRAM_CHANNEL_ID", "")
     if not re.fullmatch(r"[1-9][0-9]*", review) or not re.fullmatch(r"-100[0-9]+", channel):
         raise SystemExit("Set the private review chat ID and Digital Learning channel ID in GitHub Secrets.")
     review_id, channel_id = int(review), int(channel)
+
+    if sys.argv[1:] == ["--register-webhook"]:
+        configure_webhook()
+        return
+
+    if sys.argv[1:] == ["--webhook-callback"]:
+        process_webhook_callback(review_id, channel_id)
+        return
 
     if sys.argv[1:] == ["--send-fetch-button"]:
         telegram("sendMessage", chat_id=review_id, text=FETCH_MENU_TEXT, reply_markup=FETCH_KEYBOARD)
@@ -197,9 +273,13 @@ def main():
 
     if sys.argv[1:] == ["--verify-only"]:
         if telegram("getWebhookInfo")["url"]:
-            raise SystemExit("This bot already has a webhook. Approval polling requires the bot's existing handler.")
+            print("Telegram is delivering button taps to its registered webhook.")
         check_channel(channel_id)
         print("Verified Digital Learning and the bot's permission to post. No messages sent.")
+        return
+
+    if telegram("getWebhookInfo")["url"]:
+        print("Telegram is delivering button taps to its registered webhook.")
         return
 
     wait_seconds = 180 if sys.argv[1:] == ["--wait-for-approval"] else 0

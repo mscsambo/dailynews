@@ -17,6 +17,18 @@ on:
         description: Send the Fetch News Now button to the private review chat
         type: boolean
         default: false
+      register_webhook:
+        description: Register the configured Telegram webhook
+        type: boolean
+        default: false
+      webhook_callback:
+        description: Authenticated callback supplied by the webhook
+        type: string
+        default: ''
+      webhook_signature:
+        description: Authentication signature supplied by the webhook
+        type: string
+        default: ''
 
 permissions:
   contents: read
@@ -44,11 +56,21 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_REVIEW_CHAT_ID: ${{ secrets.TELEGRAM_REVIEW_CHAT_ID }}
           TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
+          TELEGRAM_WEBHOOK_SECRET: ${{ secrets.TELEGRAM_WEBHOOK_SECRET }}
+          TELEGRAM_WEBHOOK_URL: ${{ vars.TELEGRAM_WEBHOOK_URL }}
+          HAS_WEBHOOK_CALLBACK: ${{ inputs.webhook_callback != '' }}
+          REGISTER_WEBHOOK: ${{ inputs.register_webhook || false }}
           VERIFY_ONLY: ${{ inputs.verify_only || false }}
           SEND_FETCH_BUTTON: ${{ inputs.send_fetch_button || false }}
           DRAFT_JUST_FINISHED: ${{ github.event_name == 'workflow_run' }}
         run: |
-          if [ "$VERIFY_ONLY" = true ]; then
+          if [ "$HAS_WEBHOOK_CALLBACK" = true ]; then
+            if [ "$GITHUB_RUN_ATTEMPT" -eq 1 ]; then
+              python telegram_review.py --webhook-callback
+            fi
+          elif [ "$REGISTER_WEBHOOK" = true ]; then
+            python telegram_review.py --register-webhook
+          elif [ "$VERIFY_ONLY" = true ]; then
             python telegram_review.py --verify-only
           elif [ "$SEND_FETCH_BUTTON" = true ]; then
             python telegram_review.py --send-fetch-button

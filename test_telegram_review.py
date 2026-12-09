@@ -1,3 +1,7 @@
+import hashlib
+import hmac
+import json
+import time
 from types import SimpleNamespace
 from unittest.mock import Mock, call
 
@@ -8,6 +12,40 @@ import telegram_review as review
 
 REVIEW_ID = 123456
 CHANNEL_ID = -100987654
+
+
+@pytest.mark.parametrize("action", [review.FETCH_CALLBACK, review.APPROVE_CALLBACK])
+def test_signed_webhook_keeps_fetch_and_approval_separate(monkeypatch, tmp_path, action):
+    secret = "test-secret"
+    payload = json.dumps({
+        "id": "callback-id", "action": action, "message_id": 42,
+        "review_id": REVIEW_ID, "timestamp": int(time.time()),
+    })
+    signature = hmac.new(secret.encode(), payload.encode(), hashlib.sha256).hexdigest()
+    path = tmp_path / "event.json"
+    path.write_text(json.dumps({"inputs": {"webhook_callback": payload, "webhook_signature": signature}}))
+    monkeypatch.setenv("GITHUB_EVENT_PATH", str(path))
+    monkeypatch.setenv("TELEGRAM_WEBHOOK_SECRET", secret)
+    draft, publish, check_channel = Mock(), Mock(), Mock()
+    monkeypatch.setattr(review, "request_draft", draft)
+    monkeypatch.setattr(review, "publish_approval", publish)
+    monkeypatch.setattr(review, "check_channel", check_channel)
+
+    review.process_webhook_callback(REVIEW_ID, CHANNEL_ID)
+
+    query = {"id": "callback-id", "message": {"message_id": 42}}
+    if action == review.FETCH_CALLBACK:
+        draft.assert_called_once_with([query], REVIEW_ID)
+        publish.assert_not_called()
+        check_channel.assert_not_called()
+    else:
+        publish.assert_called_once_with(query, REVIEW_ID, CHANNEL_ID)
+        check_channel.assert_called_once_with(CHANNEL_ID)
+        draft.assert_not_called()
+
+    path.write_text(json.dumps({"inputs": {"webhook_callback": payload + " ", "webhook_signature": signature}}))
+    with pytest.raises(SystemExit, match="signature did not match"):
+        review.process_webhook_callback(REVIEW_ID, CHANNEL_ID)
 
 
 def callback(sender=REVIEW_ID, chat_id=REVIEW_ID):
