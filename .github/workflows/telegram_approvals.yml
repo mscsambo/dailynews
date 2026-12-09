@@ -13,9 +13,14 @@ on:
         description: Check bot and channel permissions without processing approvals
         type: boolean
         default: false
+      send_fetch_button:
+        description: Send the Fetch News Now button to the private review chat
+        type: boolean
+        default: false
 
 permissions:
   contents: read
+  actions: write
 
 concurrency:
   group: dailynews-telegram-approvals-${{ github.ref }}
@@ -35,14 +40,18 @@ jobs:
         run: python -m pip install requests
       - name: Process or verify approvals
         env:
+          GITHUB_TOKEN: ${{ github.token }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_REVIEW_CHAT_ID: ${{ secrets.TELEGRAM_REVIEW_CHAT_ID }}
           TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
           VERIFY_ONLY: ${{ inputs.verify_only || false }}
+          SEND_FETCH_BUTTON: ${{ inputs.send_fetch_button || false }}
           DRAFT_JUST_FINISHED: ${{ github.event_name == 'workflow_run' }}
         run: |
           if [ "$VERIFY_ONLY" = true ]; then
             python telegram_review.py --verify-only
+          elif [ "$SEND_FETCH_BUTTON" = true ]; then
+            python telegram_review.py --send-fetch-button
           elif [ "$DRAFT_JUST_FINISHED" = true ]; then
             python telegram_review.py --wait-for-approval
           else
