@@ -117,5 +117,22 @@
       "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
       "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "headlines": [
+      "Nothing គ្រោងនឹងពង្រីកខ្លួនក្នុងវិស័យ AI wearables ឱ្យខ្លាំងជាងមុន",
+      "អ្នកប្រើប្រាស់កម្រិតខ្ពស់របស់ OpenAI កំពុងជំរុញឱ្យការប្រើប្រាស់ទឹក និងថាមពលកាន់តែច្រើនឡើង",
+      "ការសិក្សារបស់ MIT រកឃើញថា មជ្ឈមណ្ឌលទិន្នន័យអាចបង្កការបំពុលដែលមើលឃើញពីអវកាស",
+      "ឧបករណ៍ចាប់សញ្ញា AI អាចដឹងពីការប្រើប្រាស់ថ្នាំប្រឆាំងជំងឺបាក់ទឹកចិត្តតាមរយៈខ្យល់ដកដង្ហើម",
+      "Google កំពុងដាក់ឱ្យប្រើប្រាស់ Gemini AI agent សម្រាប់កិច្ចការងារ"
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+      "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+      "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+      "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+    ]
   }
 ]
