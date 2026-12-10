@@ -185,5 +185,18 @@
       "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
       "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "headlines": [
+      "World Mechanics បand ដើមទុន 30 លានដុល្លារ ដើម្បីស្វែងយល់ពី AI ដែលផ្ដល់ថាមពលដល់ robots",
+      "OpenAI ប្រើប្រាស់ Codex ដើម្បីពង្រីកការឆ្លើយតបសម្របសម្រួលចំពោះភាពងាយរងគ្រោះសំខាន់ៗ",
+      "Perplexity បង្កើត និងធានាសុវត្ថិភាព AI search ជាមួយ Codex និង Daybreak"
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "https://openai.com/index/vulnerability-response-with-ai",
+      "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+    ]
   }
 ]
