@@ -168,5 +168,22 @@
       "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
       "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209"
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "headlines": [
+      "Nvidia ព្រមានអ្នកវិនិយោគអំពីផលវិបាកហិរញ្ញវត្ថុពីសំណុំរឿង Jensen Huang",
+      "អតីតប្រធានផ្នែកផលិតផលនៅ X បើកដំណើរការ startup ផ្នែករចនាសម្ព័ន្ធទំនុកចិត្តឈ្មោះ Foil",
+      "តើ AI ប្រើប្រាស់ទឹក និងអគ្គិសនីក្នុងបរិមាណប៉ុន្មាន?",
+      "New York Times ប្តឹង SpaceX ដើម្បីទប់ស្កាត់ Grok មិនឱ្យលួចព័ត៌មានក្នុងពេលវេលាជាក់ស្តែង",
+      "Google បញ្ចេញមុខងារ Ask Advisor ក្នុង Google Analytics"
+    ],
+    "urls": [
+      "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+      "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+      "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+    ]
   }
 ]
