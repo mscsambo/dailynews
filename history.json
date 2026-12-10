@@ -151,5 +151,22 @@
       "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
       "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209"
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "headlines": [
+      "Nvidia ចออกការព្រមានអំពីបញ្ហាអាជីវកម្ម",
+      "Malware ដែលអ៊ីរ៉ង់ប្រើប្រាស់ដើម្បី Hack ប្រព័ន្ធទឹកនៅអាមេរិក",
+      "Mazda និង OpenAI កែទម្រង់ការរចនាយានយន្តជាមួយ Astra",
+      "ប្រធាន Microsoft និយាយថា AI models ប្រាស្រ័យទាក់ទងគ្នាដោយប្រើភាសាដែលមនុស្សមិនយល់",
+      "MIT ដាក់កុំព្យូទ័រ quantum របស់ Google នៅមន្ទីរពិសោធន៍ Quantum Systems Laboratory ថ្មី"
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+      "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209"
+    ]
   }
 ]
