@@ -100,5 +100,22 @@
       "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
       "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/"
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "headlines": [
+      "ប្រព័ន្ធជំនួយថ្មី AlgoPilot ຊ່ວຍໃຫ້ LLMs ជ្រើសរើសយុទ្ធសាស្ត្រដោះស្រាយបញ្ហា",
+      "OpenAI បន្ថែមវិធានការការពារថ្មីនៅក្នុង ChatGPT សម្រាប់កិច្ចសន្ទនាដែលមានហានិភ័យនៃអំពើហិង្សា",
+      "ការប្រើប្រាស់ Google AI Ultra plan របស់អ្នកក្នុង coding agents ដែលមានសិទ្ធិ",
+      "Google កំពុងសហការរចនាជំនួយការស្រាវជ្រាវ AI សម្រាប់អ្នកបង្កើតគោលនយោបាយ",
+      "របាយការណ៍ដ៏សំខាន់មួយបានព្យាករណ៍ពីគ្រោះមហន្តរាយ AI ត្រឹមឆ្នាំ 2030"
+    ],
+    "urls": [
+      "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+      "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+    ]
   }
 ]
