@@ -215,5 +215,18 @@
       "https://openai.com/index/millennium-expands-openai-access",
       "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "headlines": [
+      "Palantir alums ទទួលបាន valuation រហូតដល់ $1.35B លើ AI coding tools",
+      "តម្លៃឡានអាចនឹងឡើងថ្លៃដោយសារ AI data centers ប្រមូលទិញ chips",
+      "Google ប្រកាសចេញ Nano Banana 3 AI image generator ដែលអាចផ្គូផ្គង custom style"
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+      "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+    ]
   }
 ]
