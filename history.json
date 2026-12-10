@@ -198,5 +198,22 @@
       "https://openai.com/index/vulnerability-response-with-ai",
       "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "headlines": [
+      "AI Startup ប្រើប្រាស់ Robots ដើម្បីបង្កើតឡើងវិញនូវឧស្សាហកម្ម Manufacturing",
+      "Jevons Paradox របស់ AI ហាក់ដូចជាកំពុងថយចុះកម្លាំង",
+      "DOJ ពាក់ព័ន្ធក្រុមហ៊ុន Megaspeed ក្នុងការចោទប្រកាន់រឿង λαθረμπόριο ឈីប Nvidia",
+      "Millennium ពង្រីកការប្រើប្រាស់ម៉ូដែល និងជំនាញរបស់ OpenAI",
+      "បញ្ហាច្របូកច្របល់ផ្នែកទំនាក់ទំនងជុំវិញរឿង cryptography scare របស់ AI"
+    ],
+    "urls": [
+      "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "https://openai.com/index/millennium-expands-openai-access",
+      "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
+    ]
   }
 ]
