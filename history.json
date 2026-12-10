@@ -134,5 +134,22 @@
       "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
       "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "headlines": [
+      "AI drug discovery startup Valkai ឈានដល់តម្លៃ ១.៥ ប៊ីលានដុល្លារ",
+      "ผู้បង្កើត Siri ចង់ធ្វើឱ្យការទិញទំនិញអនឡាញមានសុវត្ថិភាពជាងមុនជាមួយ AI",
+      "OpenAI និង Moonshot ចាប់ដៃគ្នាបន្ថែមវិធានការការពារក្នុង ChatGPT",
+      "អភិបាលរដ្ឋ New York ប្រើប្រាស់ AI ដើម្បីធ្វើកំណែទម្រង់ជាង ៥០០",
+      "ម៉ូដែល deep-learning ICEBERG ជួយកំណត់អត្តសញ្ញាណម៉ូលេគុលមិនស្គាល់"
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+      "https://openai.com/index/violence-interventions-in-chatgpt",
+      "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+      "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209"
+    ]
   }
 ]
