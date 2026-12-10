@@ -76,7 +76,7 @@ export default {
     try {
       const response = await fetch(workflow, {
         method: "POST",
-        redirect: "error",
+        redirect: "manual",
         headers: {
           Authorization: `Bearer ${env.GITHUB_ACTIONS_TOKEN}`,
           Accept: "application/vnd.github+json",
@@ -88,8 +88,12 @@ export default {
           inputs: { webhook_callback: payload, webhook_signature: signature },
         }),
       });
-      if (!response.ok) return new Response(null, { status: 502 });
-    } catch {
+      if (!response.ok) {
+        console.error("GitHub workflow dispatch rejected:", response.status);
+        return new Response(null, { status: 502 });
+      }
+    } catch (error) {
+      console.error("GitHub workflow dispatch unavailable:", error?.name);
       return new Response(null, { status: 502 });
     }
 

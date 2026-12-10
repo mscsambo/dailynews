@@ -38,6 +38,7 @@ test("only authenticated private review buttons reach GitHub", async (t) => {
   assert.equal(dispatch.mock.callCount(), 1);
   const [url, request] = dispatch.mock.calls[0].arguments;
   assert.match(url, /mscsambo\/dailynews\/actions\/workflows\/telegram_approvals.yml\/dispatches$/);
+  assert.equal(request.redirect, "manual");
   const { ref, inputs } = JSON.parse(request.body);
   assert.equal(ref, "main");
   const signed = JSON.parse(inputs.webhook_callback);
