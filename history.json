@@ -262,5 +262,22 @@
       "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
       "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "headlines": [
+      "AI agent Instinct ចេញផ្សាយ app ផ្ទាល់ខ្លួន",
+      "សេចក្តី testimonie របស់ Jensen Huang បង្កឱ្យមានការខឹងសម្បា",
+      "Google Playground ពង្រីកទៅកាន់ប្រទេស និងភាសាជាច្រើនទៀត",
+      "ស្វែងយល់ពីអ្នករចនាសម្ព័ន្ធស្ថាប័នរបស់ Anthropic",
+      "ការបង្កើតរចនាសម្ព័ន្ធម៉ូលេគុលឡើងវិញដោយប្រើ AI"
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+      "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+      "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+    ]
   }
 ]
