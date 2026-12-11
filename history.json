@@ -228,5 +228,22 @@
       "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
       "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "headlines": [
+      "HomeView ទទួលបាន update ថ្មីសម្រាប់ប្រើប្រាស់ជាមួយ AI chatbots",
+      "វិស្វករ Google លាលែងពីតំណែងដោយសារការអភិវឌ្ឍ AI លឿនពេក",
+      "Amazon គ្រោងនឹងចេញលក់ឧបករណ៍ mobile AI gadgets ក្នុងឆ្នាំ 2027",
+      "Google ធ្វើបច្ចុប្បន្នភាព SynthID Detector និងដាក់ឱ្យប្រើប្រាស់ Verify AI API",
+      "OpenAI បោះទុនវិនិយោគរហូតដល់ ១០០ លានដុល្លារនៅ San Francisco"
+    ],
+    "urls": [
+      "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "https://openai.com/index/investing-in-san-francisco-housing"
+    ]
   }
 ]
