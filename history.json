@@ -245,5 +245,22 @@
       "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
       "https://openai.com/index/investing-in-san-francisco-housing"
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "headlines": [
+      "CEO Jensen Huang ថា Nvidia នឹងរក្សាភាពជាម្ចាស់លើប្រព័ន្ធ AI cloud ដើម្បីទប់ស្កាត់ការរត់ពន្ធឈីប",
+      "Google បញ្ចេញម៉ូដែល AI ថ្មីសម្រាប់បម្លែងសំឡេងទៅជាអត្ថបទ (Transcription) ផ្ទាល់ក្នុងកម្មវិធី Gemini",
+      "Gemini ក្នុង Chrome ឥឡូវនេះអាចអនុវត្តជំនាញ AI ដែលបានរក្សាទុកដោយស្វ័យប្រវត្តិ",
+      "ការអាប់ដេត Gemini Notebook សន្យាថាកាត់បន្ថយបញ្ហាបញ្ចេញព័ត៌មានមិនពិត (Hallucinations) ចំនួន ៩៣ភាគរយ",
+      "AlphaFold Kinome ប្រើប្រាស់រចនាសម្ព័ន្ធប្រូតេអ៊ីន 3D ដើម្បីផែនទីការបញ្ជូនសញ្ញារបស់កោសិកា"
+    ],
+    "urls": [
+      "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+      "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    ]
   }
 ]
