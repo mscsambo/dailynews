@@ -279,5 +279,20 @@
       "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
       "https://openai.com/index/reconstructing-molecular-structures-with-ai"
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "headlines": [
+      "រ scandals របស់ Nvidia កំពុងផ្លាស់ប្តូររូបរាងអាជីវកម្មរបស់ក្រុមហ៊ុន chipmaker",
+      "Google Search Live បន្ថែមការឆ្លើយតបជាภาพថ្មីៗសម្រាប់ការសន្ទនាតាមសំឡេង",
+      "Instinct នាំយក AI agent របស់ខ្លួនទៅកាន់ Google Messages ជាមួយនឹងការគាំទ្រ RCS",
+      "OpenAI ផ្តល់កិត្តិយសដល់អ្នកការពារសិទ្ធិមនុស្ស"
+    ],
+    "urls": [
+      "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+      "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "https://openai.com/index/honoring-human-rights-defenders"
+    ]
   }
 ]
