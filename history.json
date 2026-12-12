@@ -309,5 +309,20 @@
       "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
       "https://www.wired.com/story/flora-ai-ivy-agent/"
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "headlines": [
+      "Google ដាក់បញ្ចូល C2PA metadata ក្នុង SynthID Detector",
+      "OpenAI ប្រកាសចេញ GPT-6.3 Astra ដែលយល់ដឹងពីវីដេអូ និងអូឌីយ៉ូដោយផ្ទាល់",
+      "DeepMind បង្ហាញដំណោះស្រាយជួយសម្រួលការកកស្ទះបណ្តាញអគ្គិសនី",
+      "Mozilla ប្រើប្រាស់ GPT-6 Cyber រកឃើញកំហុសឆ្គងចំនួន ១៤៦ លើ Firefox"
+    ],
+    "urls": [
+      "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "https://openai.com/business/customer-stories/mozilla-firefox-security"
+    ]
   }
 ]
