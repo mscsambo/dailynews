@@ -324,5 +324,22 @@
       "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
       "https://openai.com/business/customer-stories/mozilla-firefox-security"
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "headlines": [
+      "WhatsApp កំពុងដាក់ឱ្យដំណើរការ Scam Alert Tool ដែលប្រើប្រាស់ AI",
+      "OpenAI បានណែនាំ GPT-6.3 Astra ជាម៉ូដែលស៊េរីថ្មី",
+      "បញ្ហាប្រឈមក្នុងការធ្វើជាតូបនីយកម្ម AI នៅសហរដ្ឋអាមេរិក",
+      "ការពិនិត្យឡើងវិញលើឧបករណ៍ Meta’s Muse Charm",
+      "សារអត្ថបទដែលមិនបានបិទបាំងបង្ហាញពីតួនាទីរបស់ Alice Huang ក្នុងការរត់ពន្ធបន្ទះឈីប Nvidia ទៅកាន់ប្រទេសចចិន"
+    ],
+    "urls": [
+      "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+      "https://openai.com/index/introducing-gpt-6-3-astra",
+      "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+      "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/"
+    ]
   }
 ]
