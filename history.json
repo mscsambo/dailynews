@@ -387,5 +387,14 @@
     "urls": [
       "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "headlines": [
+      "ការបកប្រែសំឡេងជាក់ស្តែងប្រកបដោយភាពត្រឹមត្រូវ និងរឹងមាំ"
+    ],
+    "urls": [
+      "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+    ]
   }
 ]
