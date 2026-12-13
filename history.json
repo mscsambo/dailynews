@@ -354,5 +354,20 @@
       "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
       "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/"
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "headlines": [
+      "Google បានផ្អាកការងារជាមួយ startup ផ្នែក data labeling គឺ Mercor",
+      "OpenAI ត្រូវបានគេរាយការណ៍ថាប្រឈមនឹងការធ្លាក់ចុះចំណូលយ៉ាងខ្លាំង",
+      "ទិន្នន័យទឹក និងថាមពលថ្មីរបស់ OpenAI មិនបានបង្ហាញរូបភាពទូំលាយនោះទេ",
+      "សំណួរពិតប្រាកដអំពីសង្គ្រាមបន្ទះឈីបរបស់អាមេរិកជាមួយចិនកំពុងត្រូវបាត់បង់"
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/"
+    ]
   }
 ]
