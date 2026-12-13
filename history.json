@@ -341,5 +341,18 @@
       "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
       "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/"
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "headlines": [
+      "Researchers ប្រើប្រាស់វីដេអូហ្គេមដើម្បីរំខានដល់ AI cyberattacks",
+      "អតីតបុគ្គលិកផ្នែកសុវត្ថិភាពរបស់ OpenAI និង Anthropic អំពាវនាវដល់សភា",
+      "ហានិភ័យសន្តិសុខ AI បង្កើតបានជាបញ្ហាប្រឈមដ៏ធំ"
+    ],
+    "urls": [
+      "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/"
+    ]
   }
 ]
