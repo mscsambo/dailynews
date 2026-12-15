@@ -1,39 +1,5 @@
 [
   {
-    "date": "2026-12-07",
-    "headlines": [
-      "OpenAI ព្យាយាមច្រានចោលបណ្តឹងពាក់ព័ន្ធនឹងការបាញ់ប្រហារនៅសាលារៀន",
-      "Apple អាចនឹងបង្កើត App Store សម្រាប់ AI agents",
-      "YouTube បញ្ឈប់ការផ្ដល់ប្រាក់ចំណូលដល់តន្ត្រី AI",
-      "OpenAI និង Anthropic រកឃើញចំណុចខ្សោយនៅក្នុង cryptography របស់អ៊ីនធឺណិត",
-      "ចំណូលប្រចាំឆ្នាំរបស់ OpenAI ស្ថិតនៅប្រមាណ 50 ពាន់លានដុល្លារ"
-    ],
-    "urls": [
-      "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
-    ]
-  },
-  {
-    "date": "2026-12-07",
-    "headlines": [
-      "Cohere ធ្វើបច្ចុប្បន្នភាពម៉ូឌែល Transcription និងដាក់ឱ្យដំណើរការ nano version",
-      "CEO របស់ Pangram មិនគبថា AI detector របស់ខ្លួនមានភាពត្រឹមត្រូវ១០០ភាគរយនោះទេ",
-      "OpenAI និង Anthropic ថាចំណុចខ្សោយ cryptographic ថ្មីមិនមែនជាការគំរាមកំហែងបន្ទាន់នោះទេ",
-      "YouTube កាត់ផ្ដាច់ការទូទាត់ប្រាក់សម្រាប់បទចម្រៀងដែលបង្កើតឡើងដោយ AI ទាំងស្រុង",
-      "សេចក្តីថ្លែងការណ៍រួមរវាង OpenAI និង Anthropic លើការរីកចម្រើនផ្នែក cryptography"
-    ],
-    "urls": [
-      "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-      "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "https://openai.com/index/joint-statement-recent-advances-cryptography"
-    ]
-  },
-  {
     "date": "2026-12-08",
     "headlines": [
       "Instinct និង DoorDash កاونការសហការគ្នាលើសេវាកម្មដឹកជញ្ជូនតាមរយៈ AI agent",
@@ -455,6 +421,23 @@
       "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
       "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
       "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "headlines": [
+      "AI បានបង្រៀន robots ឱ្យចេះគិត ប៉ុន្តែពួកវាត្រូវរៀនធ្វើចលនា",
+      "Perplexity បង្កើនមូលនិធិនៅតម្លៃ valuation ៣៥ ប៊ីដុល្លារ ជាមួយនឹងការចូលរួមពី Nvidia",
+      "OpenAI អះអាងថា ChatGPT នឹងប្រើប្រាស់កុំព្យូទ័ររបស់អ្នកលឿនជាងមនុស្សតាមរយៈ Skydive",
+      "ការអាប់ដេត iOS 27.3 របស់ Apple ពង្រីកសមត្ថភាព Siri AI",
+      "Google បញ្ចេញ Gemini Agent ដើម្បីប្រកួតប្រជែងជាមួយ Meta"
+    ],
+    "urls": [
+      "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/"
     ]
   }
 ]
