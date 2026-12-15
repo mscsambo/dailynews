@@ -439,5 +439,20 @@
       "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
       "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/"
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "headlines": [
+      "ម៉ូដែល AI ថ្មីរបស់ Google សម្របសម្រួលរូបភាព",
+      "OpenAI ប្រកាសចេញ Skydive",
+      "Apple ពន្យារពេលមុខងារ Siri Recap និង Live Rewind",
+      "Gemini Agent ចាប់ផ្តើមដាក់ឱ្យប្រើប្រាស់ដោយឥតគិតថ្លៃ"
+    ],
+    "urls": [
+      "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+      "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
+    ]
   }
 ]
