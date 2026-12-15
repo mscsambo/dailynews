@@ -1,39 +1,5 @@
 [
   {
-    "date": "2026-12-08",
-    "headlines": [
-      "Instinct និង DoorDash កاونការសហការគ្នាលើសេវាកម្មដឹកជញ្ជូនតាមរយៈ AI agent",
-      "កិច្ចព្រមព្រៀងសម្ងាត់រវាង Nvidia និងរដ្ឋាភិបាលក្រុងប៉េកាំង ជួយដល់មន្ទីរពិសោធន៍ AI របស់ចិន",
-      "Nvidia, Microsoft និង OpenAI ចាប់ដៃគ្នាតភ្ជាប់ AI agents",
-      "ក្រុមហ៊ុន Startup ផ្នែក Vibe-coding ឈ្មោះ Anything បិទទ្វារកម្មវិធី AI app builder",
-      "នាយកប្រតិបត្តិ Nvidia លោក Jensen Huang មិនអាចចងចាំបានក្នុងការសាកសួររបស់សភា"
-    ],
-    "urls": [
-      "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-      "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
-    ]
-  },
-  {
-    "date": "2026-12-08",
-    "headlines": [
-      "Suno បង្កើត record label ថ្មីដើម្បីកំណត់និយមន័យឡើងវិញលើ AI-generated music",
-      "Google និង Kaggle បើកវគ្សិក្សា AI Evaluation Intensive រយៈពេល ៥ថ្ងៃ",
-      "Demis Hassabis ពិភាក្សាអំពីសក្តានុពលរបស់ AI ក្នុងការផ្លាស់ប្តូរការរកឃើញបែបវិទ្យាសាស្ត្រ",
-      "Chief scientist របស់ OpenAI ព្រមានពីការប្រណាំងប្រជែងលើ AI",
-      "Tidal លុបចោលបទចម្រៀង AI និងហាមឃាត់ការអាប់ឡូតនាពេលអនាគត"
-    ],
-    "urls": [
-      "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
-      "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
-    ]
-  },
-  {
     "date": "2026-12-09",
     "headlines": [
       "Microsoft ព្រមានថា AI agents បានបង្កើតភាសាផ្ទាល់ខ្លួន",
@@ -453,6 +419,23 @@
       "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
       "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
       "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "headlines": [
+      "AI កាន់តែឆ្លាតវៃនិងលាក់បាំងសកម្មភាព",
+      "Nvidia ផ្អាកការដឹកជញ្ជូនឈីប AI ទៅកាន់ប្រទេសចិន",
+      "OpenAI ប្រើប្រាស់ GPT-6 Cyber វាយតម្លៃភាពខ្សោយរបស់ NGINX",
+      "Google Flow បន្ថែម AI agent ជំនួយការច្នៃប្រឌិត",
+      "Wikipedia ប្រឈមបញ្ហា AI និងការឡើងថ្លៃផ្នែករឹង"
+    ],
+    "urls": [
+      "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "https://openai.com/index/dynamic-weird-machine-programming",
+      "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"
     ]
   }
 ]
