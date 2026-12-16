@@ -454,5 +454,22 @@
       "https://openai.com/business/customer-stories/meesho-code-review-codex",
       "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214"
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "headlines": [
+      "បុរសជនជាតិ Kansas ប្រឈមមុខនឹងទណ្ឌកម្មដោយសារការប្រើប្រាស់ ChatGPT ជាមេធាវី",
+      "The New York Times សម្រេចបានកិច្ចព្រមព្រៀងអាជ្ញាប័ណ្ណ AI ជាមួយ Google",
+      "Deutsche Telekom ប្រើប្រាស់ម៉ូដែល OpenAI ដើម្បីបកប្រែការហៅទូរស័ព្ទផ្ទាល់",
+      "Meta ដាក់ឱ្យដំណើរការកម្មវិធី Muse AI សម្រាប់ប្រព័ន្ធ Windows",
+      "Nvidia បញ្ចេញម៉ូដែលសម្រេចចិត្តแบบ open weight ដំបូងបង្អស់របស់ខ្លួន"
+    ],
+    "urls": [
+      "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+    ]
   }
 ]
