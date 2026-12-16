@@ -437,5 +437,22 @@
       "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
       "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "headlines": [
+      "ក្រុមហ៊ុន Goodfire ដែលជាអ្នកត្រួតពិនិត្យសុវត្ថិភាពរបស់ OpenAI ទទួលបានមូលនិធិ ២០០ លានដុល្លារ",
+      "មុខងារ computer use របស់ Gemini ឥឡូវនេះអាចប្រើប្រាស់បានដោយឥតគិតថ្លៃនៅលើ Mac",
+      "DeepMind ប្រកាសចេញ Lyria 4 សម្រាប់ការបង្កើតតន្ត្រី",
+      "Meesho ប្រើប្រាស់ AI ដើម្បីពិនិត្យកូដដែលមានហានិភ័យទាប",
+      "Dan Huttenlocher ចុះចេញពីតំណែងជាព្រឹទ្ធបុរសនៃ MIT Schwarzman College of Computing"
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214"
+    ]
   }
 ]
