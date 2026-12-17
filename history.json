@@ -1,133 +1,5 @@
 [
   {
-    "date": "2026-12-10",
-    "headlines": [
-      "ប្រព័ន្ធជំនួយថ្មី AlgoPilot ຊ່ວຍໃຫ້ LLMs ជ្រើសរើសយុទ្ធសាស្ត្រដោះស្រាយបញ្ហា",
-      "OpenAI បន្ថែមវិធានការការពារថ្មីនៅក្នុង ChatGPT សម្រាប់កិច្ចសន្ទនាដែលមានហានិភ័យនៃអំពើហិង្សា",
-      "ការប្រើប្រាស់ Google AI Ultra plan របស់អ្នកក្នុង coding agents ដែលមានសិទ្ធិ",
-      "Google កំពុងសហការរចនាជំនួយការស្រាវជ្រាវ AI សម្រាប់អ្នកបង្កើតគោលនយោបាយ",
-      "របាយការណ៍ដ៏សំខាន់មួយបានព្យាករណ៍ពីគ្រោះមហន្តរាយ AI ត្រឹមឆ្នាំ 2030"
-    ],
-    "urls": [
-      "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
-      "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-      "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
-    ]
-  },
-  {
-    "date": "2026-12-10",
-    "headlines": [
-      "Nothing គ្រោងនឹងពង្រីកខ្លួនក្នុងវិស័យ AI wearables ឱ្យខ្លាំងជាងមុន",
-      "អ្នកប្រើប្រាស់កម្រិតខ្ពស់របស់ OpenAI កំពុងជំរុញឱ្យការប្រើប្រាស់ទឹក និងថាមពលកាន់តែច្រើនឡើង",
-      "ការសិក្សារបស់ MIT រកឃើញថា មជ្ឈមណ្ឌលទិន្នន័យអាចបង្កការបំពុលដែលមើលឃើញពីអវកាស",
-      "ឧបករណ៍ចាប់សញ្ញា AI អាចដឹងពីការប្រើប្រាស់ថ្នាំប្រឆាំងជំងឺបាក់ទឹកចិត្តតាមរយៈខ្យល់ដកដង្ហើម",
-      "Google កំពុងដាក់ឱ្យប្រើប្រាស់ Gemini AI agent សម្រាប់កិច្ចការងារ"
-    ],
-    "urls": [
-      "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-      "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
-      "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
-      "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
-    ]
-  },
-  {
-    "date": "2026-12-10",
-    "headlines": [
-      "AI drug discovery startup Valkai ឈានដល់តម្លៃ ១.៥ ប៊ីលានដុល្លារ",
-      "ผู้បង្កើត Siri ចង់ធ្វើឱ្យការទិញទំនិញអនឡាញមានសុវត្ថិភាពជាងមុនជាមួយ AI",
-      "OpenAI និង Moonshot ចាប់ដៃគ្នាបន្ថែមវិធានការការពារក្នុង ChatGPT",
-      "អភិបាលរដ្ឋ New York ប្រើប្រាស់ AI ដើម្បីធ្វើកំណែទម្រង់ជាង ៥០០",
-      "ម៉ូដែល deep-learning ICEBERG ជួយកំណត់អត្តសញ្ញាណម៉ូលេគុលមិនស្គាល់"
-    ],
-    "urls": [
-      "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-      "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
-      "https://openai.com/index/violence-interventions-in-chatgpt",
-      "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-      "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209"
-    ]
-  },
-  {
-    "date": "2026-12-10",
-    "headlines": [
-      "Nvidia ចออกការព្រមានអំពីបញ្ហាអាជីវកម្ម",
-      "Malware ដែលអ៊ីរ៉ង់ប្រើប្រាស់ដើម្បី Hack ប្រព័ន្ធទឹកនៅអាមេរិក",
-      "Mazda និង OpenAI កែទម្រង់ការរចនាយានយន្តជាមួយ Astra",
-      "ប្រធាន Microsoft និយាយថា AI models ប្រាស្រ័យទាក់ទងគ្នាដោយប្រើភាសាដែលមនុស្សមិនយល់",
-      "MIT ដាក់កុំព្យូទ័រ quantum របស់ Google នៅមន្ទីរពិសោធន៍ Quantum Systems Laboratory ថ្មី"
-    ],
-    "urls": [
-      "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
-      "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-      "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209"
-    ]
-  },
-  {
-    "date": "2026-12-10",
-    "headlines": [
-      "Nvidia ព្រមានអ្នកវិនិយោគអំពីផលវិបាកហិរញ្ញវត្ថុពីសំណុំរឿង Jensen Huang",
-      "អតីតប្រធានផ្នែកផលិតផលនៅ X បើកដំណើរការ startup ផ្នែករចនាសម្ព័ន្ធទំនុកចិត្តឈ្មោះ Foil",
-      "តើ AI ប្រើប្រាស់ទឹក និងអគ្គិសនីក្នុងបរិមាណប៉ុន្មាន?",
-      "New York Times ប្តឹង SpaceX ដើម្បីទប់ស្កាត់ Grok មិនឱ្យលួចព័ត៌មានក្នុងពេលវេលាជាក់ស្តែង",
-      "Google បញ្ចេញមុខងារ Ask Advisor ក្នុង Google Analytics"
-    ],
-    "urls": [
-      "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-      "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-      "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-      "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
-    ]
-  },
-  {
-    "date": "2026-12-10",
-    "headlines": [
-      "World Mechanics បand ដើមទុន 30 លានដុល្លារ ដើម្បីស្វែងយល់ពី AI ដែលផ្ដល់ថាមពលដល់ robots",
-      "OpenAI ប្រើប្រាស់ Codex ដើម្បីពង្រីកការឆ្លើយតបសម្របសម្រួលចំពោះភាពងាយរងគ្រោះសំខាន់ៗ",
-      "Perplexity បង្កើត និងធានាសុវត្ថិភាព AI search ជាមួយ Codex និង Daybreak"
-    ],
-    "urls": [
-      "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "https://openai.com/index/vulnerability-response-with-ai",
-      "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
-    ]
-  },
-  {
-    "date": "2026-12-10",
-    "headlines": [
-      "AI Startup ប្រើប្រាស់ Robots ដើម្បីបង្កើតឡើងវិញនូវឧស្សាហកម្ម Manufacturing",
-      "Jevons Paradox របស់ AI ហាក់ដូចជាកំពុងថយចុះកម្លាំង",
-      "DOJ ពាក់ព័ន្ធក្រុមហ៊ុន Megaspeed ក្នុងការចោទប្រកាន់រឿង λαθረμπόριο ឈីប Nvidia",
-      "Millennium ពង្រីកការប្រើប្រាស់ម៉ូដែល និងជំនាញរបស់ OpenAI",
-      "បញ្ហាច្របូកច្របល់ផ្នែកទំនាក់ទំនងជុំវិញរឿង cryptography scare របស់ AI"
-    ],
-    "urls": [
-      "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-      "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-      "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-      "https://openai.com/index/millennium-expands-openai-access",
-      "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
-    ]
-  },
-  {
-    "date": "2026-12-10",
-    "headlines": [
-      "Palantir alums ទទួលបាន valuation រហូតដល់ $1.35B លើ AI coding tools",
-      "តម្លៃឡានអាចនឹងឡើងថ្លៃដោយសារ AI data centers ប្រមូលទិញ chips",
-      "Google ប្រកាសចេញ Nano Banana 3 AI image generator ដែលអាចផ្គូផ្គង custom style"
-    ],
-    "urls": [
-      "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-      "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
-      "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
-    ]
-  },
-  {
     "date": "2026-12-11",
     "headlines": [
       "HomeView ទទួលបាន update ថ្មីសម្រាប់ប្រើប្រាស់ជាមួយ AI chatbots",
@@ -519,6 +391,23 @@
       "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
       "https://openai.com/index/enterprise-ai-in-2027",
       "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "headlines": [
+      "Google Finance បញ្ចេញកម្មវិធីថ្មីនៅលើ iOS ជាមួយ AI insights",
+      "Anthropic ផ្តល់ថវិកាដល់អ្នកវិទ្យាសាស្ត្រដើម្បីស្រាវជ្រាវជីវសាស្ត្រជាមួយ Claude",
+      "Signal ព្រមានថា AI អាចបញ្ចប់ការផ្ញើសារឯកជនក្នុងពេលឆាប់ៗ",
+      "ស្ថាប័នហិរញ្ញវត្ថុព្រមានពីទំនួលខុសត្រូវពេលប្រើប្រាស់ AI agent",
+      "របាយការណ៍បង្ហាញពីការផ្លាស់ប្តូររបស់បច្ចេកវិទ្យា AI ក្នុងឆ្នាំ 2026"
+    ],
+    "urls": [
+      "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
     ]
   }
 ]
