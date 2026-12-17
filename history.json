@@ -454,5 +454,20 @@
       "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
       "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/"
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "headlines": [
+      "Meta's Muse ឥឡូវนี้អាចបង្កើតរូបភាព និងវิดีโอបានហើយ",
+      "អតីតអ្នកស្រាវជ្រាវ AI អះអាងថា OpenAI និង Anthropic បានបត់បែនស្ដង់ដារសុវត្ថិភាព",
+      "Photoshop និង Lightroom នឹងអនុញ្ញាតឱ្យបិទ generative AI",
+      "Google ប្រកាសចេញ Lyria 4 music AI ជាមួយនឹងការគ្រប់គ្រងការច្នៃប្រឌិតកាន់តែច្រើន"
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
+    ]
   }
 ]
