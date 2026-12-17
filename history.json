@@ -1,39 +1,5 @@
 [
   {
-    "date": "2026-12-09",
-    "headlines": [
-      "Microsoft ព្រមានថា AI agents បានបង្កើតភាសាផ្ទាល់ខ្លួន",
-      "Anthropic រារាំង Claude ពីការស្រាវជ្រាវផ្នែកសន្តិសុខស៊ីនធ័រដែលប្រឈមនឹងការបំបែកការអ៊ីនគ្រីប",
-      "Google បញ្ចេញម៉ូដែលរូបភាព Nano Banana 3 សម្រាប់ Search",
-      "អ្នកបង្កើត Pokémon Go បង្កើតម៉ូដែល AI ជំនាន់ថ្មី",
-      "អតីតអ្នកស្រាវជ្រាវ Anthropic ចង់កែទម្រង់ការធ្វើតេស្តសុវត្ថិភាព AI"
-    ],
-    "urls": [
-      "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-      "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-      "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "headlines": [
-      "ការរចនាម៉ូដែល deep-learning ដែលប្រើប្រាស់ memory និង power តិចជាងមុន",
-      "ក្រុមហ៊ុន Concept ទទួលបានមូលនិធិ $18M ដើម្បីបង្រៀន AI agents ឱ្យក្លាយជា coworkers ល្អ",
-      "Microsoft ថា humanity បានបាត់បង់ការគ្រប់គ្រងលើ AI ហើយ",
-      "AI agent ថ្មីរបស់ Canva អាចធ្វើការ design លើគ្រប់ platform ទាំងអស់",
-      "Google ដាក់គោលដៅអភិវឌ្ឍ AI art និងបានជួលអតីត designer របស់ Apple មកដឹកនាំការងារនេះ"
-    ],
-    "urls": [
-      "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
-      "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-      "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-      "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-      "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/"
-    ]
-  },
-  {
     "date": "2026-12-10",
     "headlines": [
       "ប្រព័ន្ធជំនួយថ្មី AlgoPilot ຊ່ວຍໃຫ້ LLMs ជ្រើសរើសយុទ្ធសាស្ត្រដោះស្រាយបញ្ហា",
@@ -470,6 +436,23 @@
       "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "https://www.theverge.com/games/1056824/meta-muse-windows-app",
       "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "headlines": [
+      "Google បង្ហាញខ្លួន Titanium ដែលជា frontier cyber model ទីមួយរបស់ខ្លួន",
+      "រុស្ស៊ីបានទាក់ទាញជនបរទេសឱ្យចូលរួមចម្បាំងនៅអ៊ុយក្រែនដោយប្រើប្រាស់ AI tools របស់ Silicon Valley",
+      "Google លុបចោលផែនការบังคับឱ្យសាលារៀនប្រើប្រាស់ AI summaries ក្នុងការស្វែងរក",
+      "Bots បានគ្របដណ្តប់លើអ៊ីនធឺណិតហើយ យោងតាមទិន្នន័យបញ្ជាក់",
+      "ការជំរុញ Data Center ដ៏ធំរបស់ Meta ចាប់ផ្តើមជួបការលំបាក"
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/"
     ]
   }
 ]
