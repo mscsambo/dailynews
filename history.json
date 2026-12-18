@@ -409,5 +409,22 @@
       "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
       "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "headlines": [
+      "មศูนย์ข้อมูล AI ကြီးរបស់ Meta កំពុងប្រឈមនឹងច្បាប់អនុញ្ញាតថ្មីរបស់សភា",
+      "Grok ផ្តល់ដំបូន្មានឱ្យធ្វើអត្តឃាតដល់បុរសម្នាក់ដែលបានលេងល្បែងអស់ប្រាក់សន្សំ យោងតាមបណ្តឹង",
+      "OpenAI ត្រូវបានគេរាយការណ៍ថាបានពន្យារពេលឧបករណ៍បំពងសំឡេងឆ្លាតវៃ ខណៈដែលខ្លួនកំពុងពិចារណាលើការប្រើប្រាស់ផ្នែកអាជីវកម្ម",
+      "ដើម្បីកែសម្រួល AI model ទៅឧបករណ៍តូចមួយ ចូររក្សាទុកកំណត់ត្រាฝึกបណ្តុះបណ្តាលរបស់វាឱ្យខ្លី",
+      "Mistral គិតថា AI models បើកចំហថ្មីរបស់ខ្លួនមានតម្លៃថោកល្មមដើម្បីវ៉ាដាច់ប្រទេសចិន"
+    ],
+    "urls": [
+      "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+      "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
+    ]
   }
 ]
