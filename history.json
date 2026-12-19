@@ -362,5 +362,22 @@
       "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
       "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/"
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "headlines": [
+      "ឆ្នាំដែល AI កាន់តែរីកចម្រើន និងការប្រឆាំងកាន់តែខ្លាំង",
+      "Martin Casado ពី a16z និយាយថាពួកយើងមិនគួរភ័យខ្លាចចំពោះគ្រោះថ្នាក់ cybersecurity ពី AI នោះទេ",
+      "Anthropic ចង់គ្រប់គ្រងល្បឿននៃការអភិវឌ្ឍ AI ប៉ុន្តែ Wall Street កំពុងភ្នាល់លើការបង្កើនល្បឿន",
+      "Anthropic ចង់ដោះស្រាយបញ្ហាជីវវិទ្យាដោយទាមទារជំនួយពីអ្នកវិទ្យាសាស្ត្រ",
+      "ការណែនាំ GPT-Live-1.2 ជាមួយមុខងារវីដេអូ full-duplex"
+    ],
+    "urls": [
+      "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "https://openai.com/index/introducing-gpt-live-1-2"
+    ]
   }
 ]
