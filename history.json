@@ -1,37 +1,5 @@
 [
   {
-    "date": "2026-12-12",
-    "headlines": [
-      "Google ដាក់បញ្ចូល C2PA metadata ក្នុង SynthID Detector",
-      "OpenAI ប្រកាសចេញ GPT-6.3 Astra ដែលយល់ដឹងពីវីដេអូ និងអូឌីយ៉ូដោយផ្ទាល់",
-      "DeepMind បង្ហាញដំណោះស្រាយជួយសម្រួលការកកស្ទះបណ្តាញអគ្គិសនី",
-      "Mozilla ប្រើប្រាស់ GPT-6 Cyber រកឃើញកំហុសឆ្គងចំនួន ១៤៦ លើ Firefox"
-    ],
-    "urls": [
-      "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "https://openai.com/business/customer-stories/mozilla-firefox-security"
-    ]
-  },
-  {
-    "date": "2026-12-12",
-    "headlines": [
-      "WhatsApp កំពុងដាក់ឱ្យដំណើរការ Scam Alert Tool ដែលប្រើប្រាស់ AI",
-      "OpenAI បានណែនាំ GPT-6.3 Astra ជាម៉ូដែលស៊េរីថ្មី",
-      "បញ្ហាប្រឈមក្នុងការធ្វើជាតូបនីយកម្ម AI នៅសហរដ្ឋអាមេរិក",
-      "ការពិនិត្យឡើងវិញលើឧបករណ៍ Meta’s Muse Charm",
-      "សារអត្ថបទដែលមិនបានបិទបាំងបង្ហាញពីតួនាទីរបស់ Alice Huang ក្នុងការរត់ពន្ធបន្ទះឈីប Nvidia ទៅកាន់ប្រទេសចចិន"
-    ],
-    "urls": [
-      "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
-      "https://openai.com/index/introducing-gpt-6-3-astra",
-      "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-      "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/"
-    ]
-  },
-  {
     "date": "2026-12-13",
     "headlines": [
       "Researchers ប្រើប្រាស់វីដេអូហ្គេមដើម្បីរំខានដល់ AI cyberattacks",
@@ -378,6 +346,23 @@
       "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
       "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
       "https://openai.com/index/introducing-gpt-live-1-2"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "headlines": [
+      "FAA whistleblower ថាការដាក់ឱ្យប្រើប្រាស់ AI ធ្វើឱ្យ air traffic controllers មានការភាន់ច្រឡំ និងខកចិត្ត",
+      "FTC និង DOJ ប្រកាសថា reverse acquihires ត្រូវតែឆ្លងកាត់ការពិនិត្យប្រឆាំងនឹងផ្តាច់មុខ",
+      "EFFស្នើសុំឱ្យ Google បើកឱកាសឱ្យអ្នកប្រើប្រាស់បិទ AI ក្នុងការស្វែងរក",
+      "Gemini Helium ចាប់ផ្តើមដាក់ឱ្យប្រើប្រាស់នៅថ្ងៃនេះ ដោយជំនួស Gemini 4 Hydrogen",
+      "LG ប្រកាសចេញសូហ្វវែរ AI sidekick សម្រាប់ម៉ូនីទ័រឆ្នាំ 2027 របស់ខ្លួន"
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/"
     ]
   }
 ]
