@@ -394,5 +394,22 @@
       "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "https://openai.com/business/customer-stories/qodo"
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "headlines": [
+      "ពិភពលោក Dune និងការបារម្ភចំពោះ AI Weapons",
+      "ការប្រើប្រាស់ Arabic ASR ជាមួយ NVIDIA Nemotron 3.5 Transcribe",
+      "ក្រុមហ៊ុន Abundance Wealth Counselors ប្រើប្រាស់ ChatGPT និង Codex",
+      "OpenAI បង្កើនល្បឿន Inference ជាមួយបន្ទះឈីប Etched",
+      "ការយល់ដឹងអំពី Open Models ក្នុងឆ្នាំនេះ"
+    ],
+    "urls": [
+      "https://www.wired.com/story/dune-ai-weapons-warfare/",
+      "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "https://openai.com/index/faster-inference-with-etched",
+      "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/"
+    ]
   }
 ]
