@@ -381,5 +381,18 @@
       "https://openai.com/index/human-oversight-of-ai-research",
       "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "headlines": [
+      "OpenAI បង្ហាញពីការបង្កើត Intelligent UI នៅក្នុង ChatGPT",
+      "Thinking Machines ចាប់ផ្តើមដាក់ឱ្យប្រើប្រាស់ម៉ូដែល AI ពេលវេលាពិតប្រាកដក្នុងកម្រិតកំណត់",
+      "Qodo ពិនិត្យកូដលឿនជាងមុន ១.៥ ដង ដោយប្រើប្រាស់ token តិចជាងមុន ៥០ ភាគរយ"
+    ],
+    "urls": [
+      "https://openai.com/index/how-we-built-intelligent-ui",
+      "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "https://openai.com/business/customer-stories/qodo"
+    ]
   }
 ]
