@@ -364,5 +364,22 @@
       "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
       "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/"
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "headlines": [
+      "Anthropic កำลังจำกัด AI research សម្រាប់សុវត្ថិភាព ឬដើម្បីទប់ស្កាត់គូប្រជែង?",
+      "OpenAI បន្ថែមមុខងារ live video chat ទៅក្នុង ChatGPT",
+      "ការពិនិត្យឡើងវិញឆ្នាំ ២០២៦ របស់ Google៖ របកគំហើញស្រាវជ្រាវសម្រាប់ agentic era",
+      "OpenAI វាស់វែងការត្រួតពិនិត្យរបស់មនុស្សលើការស្រាវជ្រាវ AI ដែលសម្រុះសម្រួលដោយ agent",
+      "ការណែនាំ EmbeddingGemma សម្រាប់វិស័យជីវវេជ្ជសាស្ត្រ"
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "https://openai.com/index/human-oversight-of-ai-research",
+      "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+    ]
   }
 ]
