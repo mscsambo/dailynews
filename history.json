@@ -411,5 +411,22 @@
       "https://openai.com/index/faster-inference-with-etched",
       "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/"
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "headlines": [
+      "OpenAI បញ្ចេញ Marketing plugin ថ្មីសម្រាប់ ChatGPT",
+      "OpenAI ចេញផ្សាយរបាយការណ៍ក្រោយការបោះឆ្នោតជាសកល",
+      "Hugging Face ណែនាំ Qwen4 harness adapters",
+      "Google បង្ហាញពីមេរៀនសិល្បៈទាក់ទងនឹង creative tools ក្នុងឆ្នាំ 2026",
+      "Howard Lutnick គាំទ្រ CEO របស់ Nvidia គឺ Jensen Huang"
+    ],
+    "urls": [
+      "https://openai.com/index/market-beyond-your-means",
+      "https://openai.com/index/global-post-election-report",
+      "https://huggingface.co/blog/qwen4-harness-adapters",
+      "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
+    ]
   }
 ]
