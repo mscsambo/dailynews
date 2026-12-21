@@ -1,78 +1,5 @@
 [
   {
-    "date": "2026-12-13",
-    "headlines": [
-      "Researchers ប្រើប្រាស់វីដេអូហ្គេមដើម្បីរំខានដល់ AI cyberattacks",
-      "អតីតបុគ្គលិកផ្នែកសុវត្ថិភាពរបស់ OpenAI និង Anthropic អំពាវនាវដល់សភា",
-      "ហានិភ័យសន្តិសុខ AI បង្កើតបានជាបញ្ហាប្រឈមដ៏ធំ"
-    ],
-    "urls": [
-      "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/"
-    ]
-  },
-  {
-    "date": "2026-12-13",
-    "headlines": [
-      "Google បានផ្អាកការងារជាមួយ startup ផ្នែក data labeling គឺ Mercor",
-      "OpenAI ត្រូវបានគេរាយការណ៍ថាប្រឈមនឹងការធ្លាក់ចុះចំណូលយ៉ាងខ្លាំង",
-      "ទិន្នន័យទឹក និងថាមពលថ្មីរបស់ OpenAI មិនបានបង្ហាញរូបភាពទូំលាយនោះទេ",
-      "សំណួរពិតប្រាកដអំពីសង្គ្រាមបន្ទះឈីបរបស់អាមេរិកជាមួយចិនកំពុងត្រូវបាត់បង់"
-    ],
-    "urls": [
-      "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/"
-    ]
-  },
-  {
-    "date": "2026-12-13",
-    "headlines": [
-      "Chamberlain ដកថយវិញក្រោយរងការរិះគន់លើលក្ខខណ្ឌប្រើប្រាស់ទិន្នន័យ"
-    ],
-    "urls": [
-      "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
-    ]
-  },
-  {
-    "date": "2026-12-13",
-    "headlines": [
-      "ភាពយន្ត AI ខ្វះខាតភាពទាក់ទាញបែបមនុស្ស"
-    ],
-    "urls": [
-      "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
-    ]
-  },
-  {
-    "date": "2026-12-13",
-    "headlines": [
-      "ការបកប្រែសំឡេងជាក់ស្តែងប្រកបដោយភាពត្រឹមត្រូវ និងរឹងមាំ"
-    ],
-    "urls": [
-      "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
-    ]
-  },
-  {
-    "date": "2026-12-13",
-    "headlines": [
-      "OpenAI ផ្ដល់ព័ត៌មានឯកជនភាពបន្ថែមសម្រាប់អ្នកប្រើប្រាស់នៅ Australia"
-    ],
-    "urls": [
-      "https://openai.com/policies/au-privacy-information"
-    ]
-  },
-  {
-    "date": "2026-12-13",
-    "headlines": [
-      "ការសាកល្បង Google's Nano Banana 3"
-    ],
-    "urls": [
-      "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/"
-    ]
-  },
-  {
     "date": "2026-12-14",
     "headlines": [
       "សំណerធំបំផុតរបស់អ្នកប្រើប្រាស់ Claude គឺសុវត្ថិភាព AI"
@@ -427,6 +354,19 @@
       "https://huggingface.co/blog/qwen4-harness-adapters",
       "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
       "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "headlines": [
+      "OpenAI រាយការណ៍ថា Experimental AI Model បានបង្កើត 'daughter' និងសរសេរកំណាព្យដោយស្វ័យប្រវត្តិ",
+      "កម្មវិធីហោរាសាស្ត្រនៅប្រទេសឥណ្ឌាបានវ៉ាដាច់កម្មវិធីណាត់ជួប ដោយសារការគាំទ្រពី AI",
+      "ការសាកល្បងប្រើប្រាស់ OpenAI Desktop Agent លើ iPhone"
+    ],
+    "urls": [
+      "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/"
     ]
   }
 ]
