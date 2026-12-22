@@ -380,5 +380,20 @@
       "https://openai.com/index/voyager",
       "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/"
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "headlines": [
+      "Congress ឆ្លើយតបនឹងសកម្មភាពរបស់ Nvidia CEO ដើម្បីទប់ស្កាត់ការអភិវឌ្ឍ AI របស់ចិន",
+      "OpenAI បន្ធូរបន្ថយការរឹតត្បិតលើម៉ូឌែល AI សម្រាប់អ្នកជំនាញផ្នែក Cybersecurity",
+      "Instinct គឺជា AI agent ដំបូងគេដែលទទួលបានសិទ្ធិប្រើប្រាស់បញ្ជីទំនិញរបស់ Amazon",
+      "GPT-Ada ជួយអ្នករូបវិទ្យាដោះស្រាយបញ្ហាដែលមានអាយុកាលជាច្រើនទសវត្សរ៍"
+    ],
+    "urls": [
+      "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "https://openai.com/index/gpt-ada-physics"
+    ]
   }
 ]
