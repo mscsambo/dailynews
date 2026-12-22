@@ -395,5 +395,22 @@
       "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
       "https://openai.com/index/gpt-ada-physics"
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "headlines": [
+      "Robot សាងសង់ស្រែសូឡា ដោះស្រាយបញ្ហាខ្វះខាតកម្លាំងពលកម្ម",
+      "Google បញ្ជាក់ពីកំហុសក្នុងការលុបអត្ថបទប្លក់អំពី Search និងការធ្លាក់ចុះចរាចរណ៍",
+      "Anthropic ចេញផ្សាយ Model ថ្មី ព្រមទាំងមានការដាក់កម្រិតលើការស្រាវជ្រាវ AI",
+      "ការស្វែងយល់ពីម៉ាស៊ីន Huawei AI ដែលប្រកួតប្រជែងជាមួយ Nvidia",
+      "OpenAI ណែនាំ GPT‑6.2 Cyber សម្រាប់ផ្នែកសន្តិសុខស៊ីនធឺណិត"
+    ],
+    "urls": [
+      "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+      "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+      "https://openai.com/index/introducing-gpt-6-2-cyber"
+    ]
   }
 ]
