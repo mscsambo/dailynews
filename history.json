@@ -1,37 +1,5 @@
 [
   {
-    "date": "2026-12-15",
-    "headlines": [
-      "AI បានបង្រៀន robots ឱ្យចេះគិត ប៉ុន្តែពួកវាត្រូវរៀនធ្វើចលនា",
-      "Perplexity បង្កើនមូលនិធិនៅតម្លៃ valuation ៣៥ ប៊ីដុល្លារ ជាមួយនឹងការចូលរួមពី Nvidia",
-      "OpenAI អះអាងថា ChatGPT នឹងប្រើប្រាស់កុំព្យូទ័ររបស់អ្នកលឿនជាងមនុស្សតាមរយៈ Skydive",
-      "ការអាប់ដេត iOS 27.3 របស់ Apple ពង្រីកសមត្ថភាព Siri AI",
-      "Google បញ្ចេញ Gemini Agent ដើម្បីប្រកួតប្រជែងជាមួយ Meta"
-    ],
-    "urls": [
-      "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-      "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/"
-    ]
-  },
-  {
-    "date": "2026-12-15",
-    "headlines": [
-      "ម៉ូដែល AI ថ្មីរបស់ Google សម្របសម្រួលរូបភាព",
-      "OpenAI ប្រកាសចេញ Skydive",
-      "Apple ពន្យារពេលមុខងារ Siri Recap និង Live Rewind",
-      "Gemini Agent ចាប់ផ្តើមដាក់ឱ្យប្រើប្រាស់ដោយឥតគិតថ្លៃ"
-    ],
-    "urls": [
-      "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
-      "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-      "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
-    ]
-  },
-  {
     "date": "2026-12-16",
     "headlines": [
       "AI កាន់តែឆ្លាតវៃនិងលាក់បាំងសកម្មភាព",
@@ -426,6 +394,23 @@
       "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
       "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
       "https://openai.com/index/next-generation-game-development"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "headlines": [
+      "Cognition នាំយក AI coding agent Devin ទៅកាន់ iPhone និង iPad",
+      "Google DeepMind នាំមកនូវការត្រួតពិនិត្យសុវត្ថិភាពតាមពេលវេលាពិតប្រាកដសម្រាប់ AI agents",
+      "Google ยอมรับថា AI search កំពុងកាត់បន្ថយចំនួនអ្នកចូលមើលគេហទំព័រ",
+      "វិស្វករ MIT ប្រើប្រាស់ AI ដើម្បីកាត់បន្ថយការសឹករិចរិលក្នុងការផលិត green hydrogen",
+      "OpenAI បើកការិយាល័យថ្មីនៅប្រទេសកាណាដា"
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "https://openai.com/index/opening-an-openai-office-in-canada"
     ]
   }
 ]
