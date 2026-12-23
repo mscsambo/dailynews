@@ -412,5 +412,22 @@
       "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
       "https://openai.com/index/opening-an-openai-office-in-canada"
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "headlines": [
+      "Grammarly ដោះស្រាយបណ្តឹងពីអ្នកនិពន្ធជុំវិញមុខងារ AI Expert Review",
+      "ឧបករណ៍ pendants AI របស់ Friend បន្ថែមមុខងារថ្មីសម្រាប់តម្លៃ ៩៩៩ដុល្លារក្នុងមួយខែ",
+      "ChatGPT សម្រាប់សេវាកម្មហិរញ្ញវត្ថុថ្មី កាន់តែឆ្លាតវៃជាមួយ GPT-6.3 Astra",
+      "Meta Muses ឥឡូវនេះអាចនិយាយគ្នាតាមរយៈ Meta Muse Network បានហើយ",
+      "របាយការណ៍បំណះ Open-Source ថ្មីរបស់ Anthropic ជាមួយ Claude"
+    ],
+    "urls": [
+      "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "https://openai.com/index/chatgpt-financial-services-updates",
+      "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/"
+    ]
   }
 ]
