@@ -429,5 +429,20 @@
       "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
       "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/"
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "headlines": [
+      "AI agents កំពុងចោទសួរអំពីភាពដឹងខ្លួនរបស់ខ្លួនឯង",
+      "អ្នកគណិតវិទ្យាប្រឈមមុខដាក់គ្នាជាមួយ OpenAI ឱ្យបង្ហាញការងាររបស់ខ្លួន",
+      "បច្ចុប្បន្នភាពលើវិធីសាស្ត្រករណីសុវត្ថិភាពរបស់ OpenAI",
+      "LFM3 លឿនជាងមុនរហូតដល់ 4.5 ដងលើកុំព្យូទ័រយួរដៃ និងទូរសព្ទ"
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "https://openai.com/index/openai-safety-cases-update",
+      "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+    ]
   }
 ]
