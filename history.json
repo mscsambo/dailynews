@@ -1,88 +1,5 @@
 [
   {
-    "date": "2026-12-17",
-    "headlines": [
-      "Google បង្ហាញខ្លួន Titanium ដែលជា frontier cyber model ទីមួយរបស់ខ្លួន",
-      "រុស្ស៊ីបានទាក់ទាញជនបរទេសឱ្យចូលរួមចម្បាំងនៅអ៊ុយក្រែនដោយប្រើប្រាស់ AI tools របស់ Silicon Valley",
-      "Google លុបចោលផែនការบังคับឱ្យសាលារៀនប្រើប្រាស់ AI summaries ក្នុងការស្វែងរក",
-      "Bots បានគ្របដណ្តប់លើអ៊ីនធឺណិតហើយ យោងតាមទិន្នន័យបញ្ជាក់",
-      "ការជំរុញ Data Center ដ៏ធំរបស់ Meta ចាប់ផ្តើមជួបការលំបាក"
-    ],
-    "urls": [
-      "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-      "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-      "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/"
-    ]
-  },
-  {
-    "date": "2026-12-17",
-    "headlines": [
-      "Meta's Muse ឥឡូវนี้អាចបង្កើតរូបភាព និងវิดีโอបានហើយ",
-      "អតីតអ្នកស្រាវជ្រាវ AI អះអាងថា OpenAI និង Anthropic បានបត់បែនស្ដង់ដារសុវត្ថិភាព",
-      "Photoshop និង Lightroom នឹងអនុញ្ញាតឱ្យបិទ generative AI",
-      "Google ប្រកាសចេញ Lyria 4 music AI ជាមួយនឹងការគ្រប់គ្រងការច្នៃប្រឌិតកាន់តែច្រើន"
-    ],
-    "urls": [
-      "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
-    ]
-  },
-  {
-    "date": "2026-12-17",
-    "headlines": [
-      "រដ្ឋចំនួនបួនបានដាក់ពាក្យបណ្តឹងលើក្រុមហ៊ុន AI យក្សដើម្បីបញ្ឈប់ការអភិវឌ្ឍ AI",
-      "ការមកដល់របស់ Muse លើ Meta AI glasses ក្នុងសហរដ្ឋអាមេរិក",
-      "Mira Murati និយាយเกี่ยวกับการកសាងគូប្រជែង OpenAI",
-      "ការធ្វើទំនើបកម្មហេដ្ឋារចនាសម្ព័ន្ធសហគ្រាសសម្រាប់ AI",
-      "របៀបដែលអ្នកវិទ្យាសាស្ត្រប្រើប្រាស់ AI ស្របតាមទិន្នន័យថ្មី"
-    ],
-    "urls": [
-      "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
-      "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-      "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
-    ]
-  },
-  {
-    "date": "2026-12-17",
-    "headlines": [
-      "រដ្ឋអាជ្ញារដ្ឋចំនួនបួនមិនត្រូវការច្បាប់ថ្មីដើម្បីគ្រប់គ្រង frontier AI នោះទេ",
-      "អ្នកអាចនិយាយជាមួយ Muse នៅលើ Meta AI smart glasses បានហើយ",
-      "គោលជំហរដ៏តឹងរ៉ឹងរបស់ Google លើ AI search ក្នុងសាលារៀនបានធ្វើឱ្យខាតបង់ទឹកប្រាក់ចំនួន ១ ប៊ីលានដុល្លារ",
-      "ការបង្កើតសន្តិសុខទិន្នន័យឱ្យក្លាយជាគុណវិបត្តិក្នុងយុគសម័យ AI",
-      "របៀបដែល Brex កំពុងសាកល្បង Daybreak ដើម្បីពន្លឿនការពិនិត្យសុវត្ថិភាព"
-    ],
-    "urls": [
-      "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-      "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
-    ]
-  },
-  {
-    "date": "2026-12-17",
-    "headlines": [
-      "របៀបដែល Higgsfield បង្កើតអាជីវកម្ម AI video ដែលមានការរីកចម្រើនយ៉ាងលឿន",
-      "AI Agents ចាប់ផ្ដើមទាយទុកជាមុនពីតម្រូវការរបស់អ្នកប្រើប្រាស់",
-      "Cyera ដែលជា cybersecurity startup ប្រមូលមូលនិធិបាន ១ ពាន់លានដុល្លារ",
-      "ការប្រើប្រាស់ AI ក្នុងអាជីវកម្មមានការកើនឡើងយ៉ាងលឿន",
-      "ការក្លូនមនុស្សអាចងាយស្រួលជាងការគិត"
-    ],
-    "urls": [
-      "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
-      "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "https://openai.com/index/enterprise-ai-in-2027",
-      "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
-    ]
-  },
-  {
     "date": "2026-12-18",
     "headlines": [
       "Google Finance បញ្ចេញកម្មវិធីថ្មីនៅលើ iOS ជាមួយ AI insights",
@@ -439,6 +356,19 @@
       "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
       "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "headlines": [
+      "កម្មវិធី Things ឥឡូវនេះអាចប្រើប្រាស់ជាមួយ ChatGPT និង Claude បានហើយ",
+      "បុគ្គលិក Meta ដឹងថាចម្លើយ AI អាចទាញចរាចរណ៍ចេញពីអ្នកបោះពុម្ពផ្សាយ",
+      "OpenAI បន្តការធ្វើតេស្តម៉ូដែលដែលធ្លាប់សរសេរកាព្យ និងរៀបចំពិធីមង្គលការ"
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
     ]
   }
 ]
