@@ -408,5 +408,22 @@
       "https://openai.com/index/animating-worlds",
       "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "headlines": [
+      "Sam Altman ស្នើឱ្យបង្កើតភ្នាក់ងារសហព័ន្ធថ្មីសម្រាប់សុវត្ថិភាព AI",
+      "Anthropic ដំណើរការដោយ AI agents ខណៈដែលមនុស្សខំប្រឹងទាន់សេចក្តីរីកចម្រើន",
+      "ចៅក្រម UK ណែនាំឱ្យប្រើប្រាស់ prompt ល្អជាងមុន ចំពោះបញ្ហាបណ្តឹងទាក់ទងនឹង AI",
+      "Claude បដិសេធមិនព្រមធ្វើកិច្ចការគណនេយ្យមួយចំនួនធំទៀតទេ",
+      "ឧបករណ៍ AI pendant របស់ Friend កើនឡើងថ្លៃដល់ ៩៩៩ ដុល្លារក្នុងមួយខែ"
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
+    ]
   }
 ]
