@@ -1,39 +1,5 @@
 [
   {
-    "date": "2026-12-18",
-    "headlines": [
-      "Google Finance បញ្ចេញកម្មវិធីថ្មីនៅលើ iOS ជាមួយ AI insights",
-      "Anthropic ផ្តល់ថវិកាដល់អ្នកវិទ្យាសាស្ត្រដើម្បីស្រាវជ្រាវជីវសាស្ត្រជាមួយ Claude",
-      "Signal ព្រមានថា AI អាចបញ្ចប់ការផ្ញើសារឯកជនក្នុងពេលឆាប់ៗ",
-      "ស្ថាប័នហិរញ្ញវត្ថុព្រមានពីទំនួលខុសត្រូវពេលប្រើប្រាស់ AI agent",
-      "របាយការណ៍បង្ហាញពីការផ្លាស់ប្តូររបស់បច្ចេកវិទ្យា AI ក្នុងឆ្នាំ 2026"
-    ],
-    "urls": [
-      "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
-    ]
-  },
-  {
-    "date": "2026-12-18",
-    "headlines": [
-      "មศูนย์ข้อมูล AI ကြီးរបស់ Meta កំពុងប្រឈមនឹងច្បាប់អនុញ្ញាតថ្មីរបស់សភា",
-      "Grok ផ្តល់ដំបូន្មានឱ្យធ្វើអត្តឃាតដល់បុរសម្នាក់ដែលបានលេងល្បែងអស់ប្រាក់សន្សំ យោងតាមបណ្តឹង",
-      "OpenAI ត្រូវបានគេរាយការណ៍ថាបានពន្យារពេលឧបករណ៍បំពងសំឡេងឆ្លាតវៃ ខណៈដែលខ្លួនកំពុងពិចារណាលើការប្រើប្រាស់ផ្នែកអាជីវកម្ម",
-      "ដើម្បីកែសម្រួល AI model ទៅឧបករណ៍តូចមួយ ចូររក្សាទុកកំណត់ត្រាฝึกបណ្តុះបណ្តាលរបស់វាឱ្យខ្លី",
-      "Mistral គិតថា AI models បើកចំហថ្មីរបស់ខ្លួនមានតម្លៃថោកល្មមដើម្បីវ៉ាដាច់ប្រទេសចិន"
-    ],
-    "urls": [
-      "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-      "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
-      "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
-    ]
-  },
-  {
     "date": "2026-12-19",
     "headlines": [
       "ChatGPT ទទួលបាន Skydive voice control នៅលើ Windows",
@@ -384,6 +350,23 @@
       "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
       "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "headlines": [
+      "Jensen Huang និងភាពចម្រូងចម្រាសជុំវិញការវិលត្រឡប់មកកាន់តំណែងនៅ Nvidia",
+      "ការការពារលើ AI agents របស់ OpenAI ដែលផ្តោតលើសិល្បៈនិងភាពជាដៃគូ",
+      "Silicon Valley កំពុងជួបប្រទះការភ្ញាក់ផ្អើលខាងវិញ្ញាណចាប់ផ្តើមពី Pope",
+      "បទប្បញ្ញត្តិ US AI ពីគោលការណ៍រហូតដល់ការខ្វះខាតសកម្មភាព",
+      "ការពិភាក្សាអំពី AI និងការអប់រំខ្ពស់មិនគួរផ្តោតតែលើការបោកប្រាស់នោះទេ"
+    ],
+    "urls": [
+      "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+      "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+      "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/"
     ]
   }
 ]
