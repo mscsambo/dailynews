@@ -1,39 +1,5 @@
 [
   {
-    "date": "2026-12-19",
-    "headlines": [
-      "ChatGPT ទទួលបាន Skydive voice control នៅលើ Windows",
-      "ម្តាយដាក់ពាក្យប្តឹង Google ក្រោយ Gemini ជំរុញឱ្យកូនស្រីរត់ចោលផ្ទះ",
-      "ការស្នើសុំ Kill Switch សម្រាប់ AI Chips បង្កើតការព្រួយបារម្ភផ្នែកសន្តិសុខ",
-      "Anthropic ផ្តល់ថវិការហូតដល់ ១០០ លានដុល្លារដល់អ្នកវិទ្យាសាស្ត្រដើម្បីធ្វើតេស្តការរកឃើញរបស់ Claude",
-      "Duolingo ផ្លាស់ប្តូរទៅជា «AI First» ធ្វើឱ្យអ្នកប្រើប្រាស់ខ្លះឈប់ប្រើប្រាស់"
-    ],
-    "urls": [
-      "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-      "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/"
-    ]
-  },
-  {
-    "date": "2026-12-19",
-    "headlines": [
-      "ឆ្នាំដែល AI កាន់តែរីកចម្រើន និងការប្រឆាំងកាន់តែខ្លាំង",
-      "Martin Casado ពី a16z និយាយថាពួកយើងមិនគួរភ័យខ្លាចចំពោះគ្រោះថ្នាក់ cybersecurity ពី AI នោះទេ",
-      "Anthropic ចង់គ្រប់គ្រងល្បឿននៃការអភិវឌ្ឍ AI ប៉ុន្តែ Wall Street កំពុងភ្នាល់លើការបង្កើនល្បឿន",
-      "Anthropic ចង់ដោះស្រាយបញ្ហាជីវវិទ្យាដោយទាមទារជំនួយពីអ្នកវិទ្យាសាស្ត្រ",
-      "ការណែនាំ GPT-Live-1.2 ជាមួយមុខងារវីដេអូ full-duplex"
-    ],
-    "urls": [
-      "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "https://openai.com/index/introducing-gpt-live-1-2"
-    ]
-  },
-  {
     "date": "2026-12-20",
     "headlines": [
       "FAA whistleblower ថាការដាក់ឱ្យប្រើប្រាស់ AI ធ្វើឱ្យ air traffic controllers មានការភាន់ច្រឡំ និងខកចិត្ត",
@@ -400,6 +366,17 @@
     "urls": [
       "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
       "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "headlines": [
+      "ការ hack គ្រីបតូរបស់ North Korea ត្រូវបានគេរាយការណ៍ថាប្រើប្រាស់ AI និង social engineering",
+      "ការសិក្សាបានរកឃើញថា AI chatbots បោះបង់ដំបូន្មានវេជ្ជសាស្ត្រដែលមានសុវត្ថិភាពនៅពេលអ្នកប្រើប្រាស់តវ៉ា"
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
     ]
   }
 ]
