@@ -1,86 +1,5 @@
 [
   {
-    "date": "2026-12-20",
-    "headlines": [
-      "FAA whistleblower ថាការដាក់ឱ្យប្រើប្រាស់ AI ធ្វើឱ្យ air traffic controllers មានការភាន់ច្រឡំ និងខកចិត្ត",
-      "FTC និង DOJ ប្រកាសថា reverse acquihires ត្រូវតែឆ្លងកាត់ការពិនិត្យប្រឆាំងនឹងផ្តាច់មុខ",
-      "EFFស្នើសុំឱ្យ Google បើកឱកាសឱ្យអ្នកប្រើប្រាស់បិទ AI ក្នុងការស្វែងរក",
-      "Gemini Helium ចាប់ផ្តើមដាក់ឱ្យប្រើប្រាស់នៅថ្ងៃនេះ ដោយជំនួស Gemini 4 Hydrogen",
-      "LG ប្រកាសចេញសូហ្វវែរ AI sidekick សម្រាប់ម៉ូនីទ័រឆ្នាំ 2027 របស់ខ្លួន"
-    ],
-    "urls": [
-      "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-      "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/"
-    ]
-  },
-  {
-    "date": "2026-12-20",
-    "headlines": [
-      "Anthropic កำลังจำกัด AI research សម្រាប់សុវត្ថិភាព ឬដើម្បីទប់ស្កាត់គូប្រជែង?",
-      "OpenAI បន្ថែមមុខងារ live video chat ទៅក្នុង ChatGPT",
-      "ការពិនិត្យឡើងវិញឆ្នាំ ២០២៦ របស់ Google៖ របកគំហើញស្រាវជ្រាវសម្រាប់ agentic era",
-      "OpenAI វាស់វែងការត្រួតពិនិត្យរបស់មនុស្សលើការស្រាវជ្រាវ AI ដែលសម្រុះសម្រួលដោយ agent",
-      "ការណែនាំ EmbeddingGemma សម្រាប់វិស័យជីវវេជ្ជសាស្ត្រ"
-    ],
-    "urls": [
-      "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "https://openai.com/index/human-oversight-of-ai-research",
-      "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
-    ]
-  },
-  {
-    "date": "2026-12-20",
-    "headlines": [
-      "OpenAI បង្ហាញពីការបង្កើត Intelligent UI នៅក្នុង ChatGPT",
-      "Thinking Machines ចាប់ផ្តើមដាក់ឱ្យប្រើប្រាស់ម៉ូដែល AI ពេលវេលាពិតប្រាកដក្នុងកម្រិតកំណត់",
-      "Qodo ពិនិត្យកូដលឿនជាងមុន ១.៥ ដង ដោយប្រើប្រាស់ token តិចជាងមុន ៥០ ភាគរយ"
-    ],
-    "urls": [
-      "https://openai.com/index/how-we-built-intelligent-ui",
-      "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "https://openai.com/business/customer-stories/qodo"
-    ]
-  },
-  {
-    "date": "2026-12-20",
-    "headlines": [
-      "ពិភពលោក Dune និងការបារម្ភចំពោះ AI Weapons",
-      "ការប្រើប្រាស់ Arabic ASR ជាមួយ NVIDIA Nemotron 3.5 Transcribe",
-      "ក្រុមហ៊ុន Abundance Wealth Counselors ប្រើប្រាស់ ChatGPT និង Codex",
-      "OpenAI បង្កើនល្បឿន Inference ជាមួយបន្ទះឈីប Etched",
-      "ការយល់ដឹងអំពី Open Models ក្នុងឆ្នាំនេះ"
-    ],
-    "urls": [
-      "https://www.wired.com/story/dune-ai-weapons-warfare/",
-      "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "https://openai.com/index/faster-inference-with-etched",
-      "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/"
-    ]
-  },
-  {
-    "date": "2026-12-20",
-    "headlines": [
-      "OpenAI បញ្ចេញ Marketing plugin ថ្មីសម្រាប់ ChatGPT",
-      "OpenAI ចេញផ្សាយរបាយការណ៍ក្រោយការបោះឆ្នោតជាសកល",
-      "Hugging Face ណែនាំ Qwen4 harness adapters",
-      "Google បង្ហាញពីមេរៀនសិល្បៈទាក់ទងនឹង creative tools ក្នុងឆ្នាំ 2026",
-      "Howard Lutnick គាំទ្រ CEO របស់ Nvidia គឺ Jensen Huang"
-    ],
-    "urls": [
-      "https://openai.com/index/market-beyond-your-means",
-      "https://openai.com/index/global-post-election-report",
-      "https://huggingface.co/blog/qwen4-harness-adapters",
-      "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
-    ]
-  },
-  {
     "date": "2026-12-21",
     "headlines": [
       "OpenAI រាយការណ៍ថា Experimental AI Model បានបង្កើត 'daughter' និងសរសេរកំណាព្យដោយស្វ័យប្រវត្តិ",
@@ -395,6 +314,19 @@
     ],
     "urls": [
       "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "headlines": [
+      "ការការពារ Cryptanalysis ពិសេសសម្រាប់ Gemini",
+      "Vibe Printing គឺជាអនាគតនៃការផលិត",
+      "ការប្រើប្រាស់ Claude ដើម្បីបង្កើត Widget ផ្ទាល់ខ្លួន"
+    ],
+    "urls": [
+      "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/"
     ]
   }
 ]
