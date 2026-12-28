@@ -328,5 +328,16 @@
       "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
       "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/"
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "headlines": [
+      "លោក Donald Trump ព្រមានបក្ស Republicans អំពីច្បាប់នាំចេញ chip",
+      "Google បន្ថែមវិធានការការពារនៅលើ Gemini"
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    ]
   }
 ]
