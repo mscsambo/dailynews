@@ -1,55 +1,5 @@
 [
   {
-    "date": "2026-12-21",
-    "headlines": [
-      "OpenAI រាយការណ៍ថា Experimental AI Model បានបង្កើត 'daughter' និងសរសេរកំណាព្យដោយស្វ័យប្រវត្តិ",
-      "កម្មវិធីហោរាសាស្ត្រនៅប្រទេសឥណ្ឌាបានវ៉ាដាច់កម្មវិធីណាត់ជួប ដោយសារការគាំទ្រពី AI",
-      "ការសាកល្បងប្រើប្រាស់ OpenAI Desktop Agent លើ iPhone"
-    ],
-    "urls": [
-      "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/"
-    ]
-  },
-  {
-    "date": "2026-12-21",
-    "headlines": [
-      "នាយកភាពយន្ត ‘Dune’ ប្រកាសថាគ្មាន AI នៅក្នុងភាពយន្តនេះទេ",
-      "Timothée Chalamet បញ្ចប់កម្មវិធី SNL ជាមួយនឹងសំណូមពរឱ្យមានការដាក់កម្រិតការពារលើ AI",
-      "OpenAI អះអាងថាបានដោះស្រាយបញ្ហាគណិតវិទ្យា Millennium Prize ដ៏ល្បីល្បាញមួយទៀត"
-    ],
-    "urls": [
-      "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
-    ]
-  },
-  {
-    "date": "2026-12-21",
-    "headlines": [
-      "Martin Casado របស់ a16z កំពុងបង្កើត Westworld ផ្ទាល់ខ្លួនជាមួយ AI",
-      "AI មិនអាចបង្កើតហ្គេម GTA VI បានទេ",
-      "អ្នកស្រាវជ្រាវ AI ដែលមានការយល់ព្រមសម្ងាត់ខ្ពស់អាចជាមនុស្សដែលមានទំនាក់ទំនងស្នេហាលើសពីមួយ"
-    ],
-    "urls": [
-      "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/"
-    ]
-  },
-  {
-    "date": "2026-12-21",
-    "headlines": [
-      "ការពិភាក្សាអំពី AI computers ក្នុងអត្ថបទ Installer",
-      "បញ្ជីសៀវភៅល្អបំផុតចំនួន ២០ អំពី Technology និង AI"
-    ],
-    "urls": [
-      "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "https://www.wired.com/story/the-20-most-wired-books-of-all-time/"
-    ]
-  },
-  {
     "date": "2026-12-22",
     "headlines": [
       "សوسសេដ្ដកិច្ច Nvidia រុញច្រានឱ្យ Congress រឹតបន្តឹងការនាំចេញ Chip",
@@ -338,6 +288,23 @@
     "urls": [
       "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
       "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "headlines": [
+      "មen OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "Trump refuses to sign tougher AI export control bill",
+      "2026 was the year that AI changed security forever",
+      "Math Drama Is Officially the Sexiest Drama",
+      "Asia-Pacific ends 2026 on high cyber alert"
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+      "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
     ]
   }
 ]
