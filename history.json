@@ -1,69 +1,5 @@
 [
   {
-    "date": "2026-12-22",
-    "headlines": [
-      "សوسសេដ្ដកិច្ច Nvidia រុញច្រានឱ្យ Congress រឹតបន្តឹងការនាំចេញ Chip",
-      "Microsoft CEO រិះគន់ AI labs យ៉ាងខ្លាំងជុំវិញវិបត្តិ cybersecurity",
-      "មូលហេតុដែលអ្នកជីវវិទូមានអារម្មណ៍ថាមានការគណនា AI នៅថ្ងៃអនាគត",
-      "ការណែនាំអំពី OpenAI Voyager",
-      "ភាពយន្ត 'Artificial' រិះគន់អ្នកបង្កើត AI និងផ្ញើសារព្រមានងងឹតអំពីគ្រោះថ្នាក់របស់វា"
-    ],
-    "urls": [
-      "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "https://openai.com/index/voyager",
-      "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/"
-    ]
-  },
-  {
-    "date": "2026-12-22",
-    "headlines": [
-      "Congress ឆ្លើយតបនឹងសកម្មភាពរបស់ Nvidia CEO ដើម្បីទប់ស្កាត់ការអភិវឌ្ឍ AI របស់ចិន",
-      "OpenAI បន្ធូរបន្ថយការរឹតត្បិតលើម៉ូឌែល AI សម្រាប់អ្នកជំនាញផ្នែក Cybersecurity",
-      "Instinct គឺជា AI agent ដំបូងគេដែលទទួលបានសិទ្ធិប្រើប្រាស់បញ្ជីទំនិញរបស់ Amazon",
-      "GPT-Ada ជួយអ្នករូបវិទ្យាដោះស្រាយបញ្ហាដែលមានអាយុកាលជាច្រើនទសវត្សរ៍"
-    ],
-    "urls": [
-      "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-      "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "https://openai.com/index/gpt-ada-physics"
-    ]
-  },
-  {
-    "date": "2026-12-22",
-    "headlines": [
-      "Robot សាងសង់ស្រែសូឡា ដោះស្រាយបញ្ហាខ្វះខាតកម្លាំងពលកម្ម",
-      "Google បញ្ជាក់ពីកំហុសក្នុងការលុបអត្ថបទប្លក់អំពី Search និងការធ្លាក់ចុះចរាចរណ៍",
-      "Anthropic ចេញផ្សាយ Model ថ្មី ព្រមទាំងមានការដាក់កម្រិតលើការស្រាវជ្រាវ AI",
-      "ការស្វែងយល់ពីម៉ាស៊ីន Huawei AI ដែលប្រកួតប្រជែងជាមួយ Nvidia",
-      "OpenAI ណែនាំ GPT‑6.2 Cyber សម្រាប់ផ្នែកសន្តិសុខស៊ីនធឺណិត"
-    ],
-    "urls": [
-      "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-      "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-      "https://openai.com/index/introducing-gpt-6-2-cyber"
-    ]
-  },
-  {
-    "date": "2026-12-22",
-    "headlines": [
-      "Anthropic ចេញផ្សាយ Model Sonnet និង Opus ថ្មីដែលមានជំនាញ 3D ប្រសើរជាងមុន",
-      "បុគ្គលិក AI របស់ Google ម្នាក់ទៀតបានលាលែងពីតំណែងដោយសារបញ្ហាការអភិវឌ្ឍ",
-      "Google បង្ហាញការណែនាំ និង Prompt មានប្រយោជន៍ចំនួន ៧០ សម្រាប់ឆ្នាំ ២០២៦",
-      "ជំនាន់បន្ទាប់នៃការអភិវឌ្ឍហ្គេមពី OpenAI"
-    ],
-    "urls": [
-      "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "https://openai.com/index/next-generation-game-development"
-    ]
-  },
-  {
     "date": "2026-12-23",
     "headlines": [
       "Cognition នាំយក AI coding agent Devin ទៅកាន់ iPhone និង iPad",
@@ -320,6 +256,21 @@
       "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
       "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
       "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "headlines": [
+      "ការវិនិយោគដ៏ធំបំផុតរបស់ Nvidia លើ startup ផ្នែក AI ចាប់តាំងពីឆ្នាំ ២០២៣",
+      "ការប្រកាសធំៗចំនួន ៦០ របស់ Google ក្នុងឆ្នាំ ២០២៦",
+      "PlayStation បានប្រើប្រាស់ទិន្នន័យផ្ទាល់ខ្លួនរបស់អ្នកដើម្បីហ្វឹកហាត់ AI អស់រយៈពេលជាច្រើនខែ",
+      "ការហេកប្រព័ន្ធដ៏អាក្រក់បំផុតក្នុងឆ្នាំ ២០២៦"
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "https://www.wired.com/story/the-worst-hacks-of-2026/"
     ]
   }
 ]
