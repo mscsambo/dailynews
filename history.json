@@ -1,54 +1,5 @@
 [
   {
-    "date": "2026-12-23",
-    "headlines": [
-      "Cognition នាំយក AI coding agent Devin ទៅកាន់ iPhone និង iPad",
-      "Google DeepMind នាំមកនូវការត្រួតពិនិត្យសុវត្ថិភាពតាមពេលវេលាពិតប្រាកដសម្រាប់ AI agents",
-      "Google ยอมรับថា AI search កំពុងកាត់បន្ថយចំនួនអ្នកចូលមើលគេហទំព័រ",
-      "វិស្វករ MIT ប្រើប្រាស់ AI ដើម្បីកាត់បន្ថយការសឹករិចរិលក្នុងការផលិត green hydrogen",
-      "OpenAI បើកការិយាល័យថ្មីនៅប្រទេសកាណាដា"
-    ],
-    "urls": [
-      "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
-      "https://openai.com/index/opening-an-openai-office-in-canada"
-    ]
-  },
-  {
-    "date": "2026-12-23",
-    "headlines": [
-      "Grammarly ដោះស្រាយបណ្តឹងពីអ្នកនិពន្ធជុំវិញមុខងារ AI Expert Review",
-      "ឧបករណ៍ pendants AI របស់ Friend បន្ថែមមុខងារថ្មីសម្រាប់តម្លៃ ៩៩៩ដុល្លារក្នុងមួយខែ",
-      "ChatGPT សម្រាប់សេវាកម្មហិរញ្ញវត្ថុថ្មី កាន់តែឆ្លាតវៃជាមួយ GPT-6.3 Astra",
-      "Meta Muses ឥឡូវនេះអាចនិយាយគ្នាតាមរយៈ Meta Muse Network បានហើយ",
-      "របាយការណ៍បំណះ Open-Source ថ្មីរបស់ Anthropic ជាមួយ Claude"
-    ],
-    "urls": [
-      "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "https://openai.com/index/chatgpt-financial-services-updates",
-      "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/"
-    ]
-  },
-  {
-    "date": "2026-12-23",
-    "headlines": [
-      "AI agents កំពុងចោទសួរអំពីភាពដឹងខ្លួនរបស់ខ្លួនឯង",
-      "អ្នកគណិតវិទ្យាប្រឈមមុខដាក់គ្នាជាមួយ OpenAI ឱ្យបង្ហាញការងាររបស់ខ្លួន",
-      "បច្ចុប្បន្នភាពលើវិធីសាស្ត្រករណីសុវត្ថិភាពរបស់ OpenAI",
-      "LFM3 លឿនជាងមុនរហូតដល់ 4.5 ដងលើកុំព្យូទ័រយួរដៃ និងទូរសព្ទ"
-    ],
-    "urls": [
-      "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "https://openai.com/index/openai-safety-cases-update",
-      "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
-    ]
-  },
-  {
     "date": "2026-12-24",
     "headlines": [
       "Cloudflare រាយការណ៍ពីការកើនឡើង ៣,០០០% នៃការឆ្លើយតបការវាយប្រហារតាមអ៊ីនធឺណិត",
@@ -282,6 +233,21 @@
     "urls": [
       "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
       "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "headlines": [
+      "វិធីបិទ Pop-ups របស់ Google Docs ដែលមាន Gemini",
+      "FBI កំពុងស៊ើបអង្កេតករណីធ្លាយកូដ Gemini AI របស់ Google",
+      "AI Agents កំពុងបំផ្លាញភាពឯកជនតាមអ៊ីនធឺណិតក្នុងទម្រង់ថ្មី",
+      "ត្រៀមខ្លួនសម្រាប់ AI នៅក្នុងខួរក្បាលរបស់អ្នក"
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/"
     ]
   }
 ]
