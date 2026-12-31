@@ -249,5 +249,18 @@
       "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
       "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "headlines": [
+      "Nvidia អាចនឹងទុកឱ្យក្រុមហ៊ុន AI ធំៗដែលខ្លួនបានផ្តល់មូលនិធិប្រឈមមុខនឹងភាពលំបាក",
+      "Google ដកមុខងារ AI លើកាមេរ៉ាចេញពីទូរស័ព្ទ Pixel ដែលធ្លាប់បានផ្សព្វផ្សាយយ៉ាងខ្លាំង",
+      "ការប្រើប្រាស់ AI នឹងមានតម្លៃថោកជាងមុន ប៉ុន្តែការសាងសង់នឹងមានតម្លៃថ្លៃជាងនៅឆ្នាំ 2027"
+    ],
+    "urls": [
+      "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+    ]
   }
 ]
