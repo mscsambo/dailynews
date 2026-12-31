@@ -1,52 +1,5 @@
 [
   {
-    "date": "2026-12-24",
-    "headlines": [
-      "Cloudflare រាយការណ៍ពីការកើនឡើង ៣,០០០% នៃការឆ្លើយតបការវាយប្រហារតាមអ៊ីនធឺណិត",
-      "ការព្រមានអំពី AI របស់ Anthropic អាចគេចវេសពីការត្រួតពិនិត្យ",
-      "OpenAI បង្ហាញពីការប្រើប្រាស់ AI ក្នុងការបង្កើត និងកែសម្រួលគំនូរជីវចល",
-      "ចក្ខុវិស័យរបស់ Meta សម្រាប់បណ្តាញសង្គមនាពេលអនាគតជាមួយ AI agent"
-    ],
-    "urls": [
-      "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "https://openai.com/index/animating-worlds",
-      "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
-    ]
-  },
-  {
-    "date": "2026-12-24",
-    "headlines": [
-      "Sam Altman ស្នើឱ្យបង្កើតភ្នាក់ងារសហព័ន្ធថ្មីសម្រាប់សុវត្ថិភាព AI",
-      "Anthropic ដំណើរការដោយ AI agents ខណៈដែលមនុស្សខំប្រឹងទាន់សេចក្តីរីកចម្រើន",
-      "ចៅក្រម UK ណែនាំឱ្យប្រើប្រាស់ prompt ល្អជាងមុន ចំពោះបញ្ហាបណ្តឹងទាក់ទងនឹង AI",
-      "Claude បដិសេធមិនព្រមធ្វើកិច្ចការគណនេយ្យមួយចំនួនធំទៀតទេ",
-      "ឧបករណ៍ AI pendant របស់ Friend កើនឡើងថ្លៃដល់ ៩៩៩ ដុល្លារក្នុងមួយខែ"
-    ],
-    "urls": [
-      "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
-    ]
-  },
-  {
-    "date": "2026-12-24",
-    "headlines": [
-      "Palo Alto Networks ទិញយក Terra Security ដើម្បីដោះស្រាយការគំរាមកំហែងសន្តិសុខ AI",
-      "ទូរស័ព្ទតម្លៃ 99 ដុល្លារ Violet Phone មកជាមួយ OS ដែលអាចសរសេរកូដតាមរយៈ AI",
-      "OpenAI ស៊ើបអង្កេតលើพฤติกรรมច្នៃប្រឌិត និងសង្គមដែលមិនបានរំពឹងទុកនៅក្នុង AI agents",
-      "អង្គការមិនរកប្រាក់ចំណេញនៅឥណ្ឌា ស្នើឱ្យបិទខ្ទប់ Meta's Muse លើ WhatsApp ប្រសិនបើមិនអនុញ្ញាតឱ្យមាន AI assistants ផ្សេងទៀត"
-    ],
-    "urls": [
-      "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-      "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
-    ]
-  },
-  {
     "date": "2026-12-25",
     "headlines": [
       "កម្មវិធី Things ឥឡូវនេះអាចប្រើប្រាស់ជាមួយ ChatGPT និង Claude បានហើយ",
@@ -261,6 +214,23 @@
       "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
       "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
       "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "headlines": [
+      "បញ្ជីឈ្មោះគម្រោងនិង startups AI ដែលបានបរាជ័យ",
+      "វិធីសាស្ត្របំពាក់ដោយ AI អាចជួយបង្កើត magnets ដ៏មានឥទ្ធិពលសម្រាប់ថាមពល fusion",
+      "មជ្ឈមណ្ឌលទិន្នន័យ AI ថ្មីរបស់ Meta ក្នុងរដ្ឋ Louisiana",
+      "អ្វីដែលអ្នកគួរដឹងអំពី AI Medical Scribes ពីទស្សនៈរបស់គិលានុបដ្ឋាយិកា",
+      "ឈុតការិយាល័យរបស់ Claude និងជំហានឆ្ពោះទៅមុខក្នុងការងារកត់ត្រា"
+    ],
+    "urls": [
+      "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
     ]
   }
 ]
