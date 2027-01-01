@@ -1,33 +1,5 @@
 [
   {
-    "date": "2026-12-25",
-    "headlines": [
-      "កម្មវិធី Things ឥឡូវនេះអាចប្រើប្រាស់ជាមួយ ChatGPT និង Claude បានហើយ",
-      "បុគ្គលិក Meta ដឹងថាចម្លើយ AI អាចទាញចរាចរណ៍ចេញពីអ្នកបោះពុម្ពផ្សាយ",
-      "OpenAI បន្តការធ្វើតេស្តម៉ូដែលដែលធ្លាប់សរសេរកាព្យ និងរៀបចំពិធីមង្គលការ"
-    ],
-    "urls": [
-      "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
-    ]
-  },
-  {
-    "date": "2026-12-25",
-    "headlines": [
-      "Rabbit R1 ទទួលបានការអាប់ដេតសូហ្វវែរ OS3",
-      "អន្តរណេតចាប់ផ្តើមនិយមខ្លឹមសារដែលបង្កើតដោយ AI",
-      "AI កំពុងបង្កើតការភ្ញាក់ផ្អើលយ៉ាងខ្លាំងដល់អនាគត",
-      "ការព្រួយបារម្ភជុំវិញការរឹតបន្តឹងលើ cryptanalysis ពីមន្ទីរពិសោធន៍ AI"
-    ],
-    "urls": [
-      "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-      "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
-    ]
-  },
-  {
     "date": "2026-12-26",
     "headlines": [
       "Jensen Huang និងភាពចម្រូងចម្រាសជុំវិញការវិលត្រឡប់មកកាន់តំណែងនៅ Nvidia",
@@ -244,6 +216,19 @@
       "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
       "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
       "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "headlines": [
+      "Anthropic 承认 « គ្មានចេតនា » បញ្ជូនទិន្នន័យ chat ទៅកាន់ភាគីទីបី",
+      "ច្បាប់បច្ចេកវិទ្យាថ្មីឆ្នាំ 2027 ដាក់កម្រិតលើ AI និងប្រព័ន្ធផ្សព្វផ្សាយសង្គម",
+      "និន្នាការ Physical AI និងសញ្ញាព្រមាននៃការធ្លាក់ចុះ"
+    ],
+    "urls": [
+      "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
     ]
   }
 ]
