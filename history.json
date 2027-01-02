@@ -230,5 +230,18 @@
       "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
       "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "headlines": [
+      "ក្រុមហ៊ុន Plaud ប្រកាសពីការលេចធ្លាយទិន្នន័យដែល Hacker អាចចូលមើលការថត់ថ្នេងផ្ទាល់ខ្លួន",
+      "ការបញ្ចេញ Agentic Resource Discovery 1.0 និង Banyan ដើម្បីតភ្ជាប់ AI Agents ទៅនឹងទិន្នន័យបើកចំហ",
+      "ឆ្នាំ 2026 ជាឆ្នាំនៃគ្រោះមហន្តរាយសុវត្ថិភាព AI"
+    ],
+    "urls": [
+      "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "https://huggingface.co/blog/agentic-resource-discovery",
+      "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
+    ]
   }
 ]
